@@ -793,8 +793,6 @@ m365_folder_new_message_info_from_mail_message (CamelFolder *folder,
 
 typedef struct _SummaryDeltaData {
 	CamelFolder *folder;
-	CamelFolderChangeInfo *changes;
-	GPtrArray *removed_uids; /* gchar * - from the Camel string pool */
 	GHashTable *known_uids; /* (nullable) if not NULL, then holds currently known UID-s and which left are removed; it's when checking without delta link */
 } SummaryDeltaData;
 
@@ -807,6 +805,8 @@ m365_folder_got_summary_messages_cb (EM365Connection *cnc,
 {
 	SummaryDeltaData *sdd = user_data;
 	CamelFolderSummary *summary;
+	CamelFolderChangeInfo *batch_changes = NULL;
+	GPtrArray *batch_removed = NULL;
 	GSList *link;
 
 	g_return_val_if_fail (sdd != NULL, FALSE);
@@ -834,23 +834,25 @@ m365_folder_got_summary_messages_cb (EM365Connection *cnc,
 				g_hash_table_remove (sdd->known_uids, pooled_uid);
 		}
 
-		if (!sdd->changes)
-			sdd->changes = camel_folder_change_info_new ();
-
 		if (e_m365_delta_is_removed_object (mail)) {
-			if (!sdd->removed_uids)
-				sdd->removed_uids = g_ptr_array_new_with_free_func ((GDestroyNotify) camel_pstring_free);
-			g_ptr_array_add (sdd->removed_uids, (gpointer) camel_pstring_strdup (id));
+			if (!batch_removed)
+				batch_removed = g_ptr_array_new_with_free_func ((GDestroyNotify) camel_pstring_free);
+			g_ptr_array_add (batch_removed, (gpointer) camel_pstring_strdup (id));
 
-			camel_folder_change_info_remove_uid (sdd->changes, id);
+			if (!batch_changes)
+				batch_changes = camel_folder_change_info_new ();
+			camel_folder_change_info_remove_uid (batch_changes, id);
 		} else {
 			CamelMessageInfo *info;
 
 			info = camel_folder_summary_get (summary, id);
 
 			if (info) {
-				if (m365_folder_update_message_info (info, mail))
-					camel_folder_change_info_change_uid (sdd->changes, id);
+				if (m365_folder_update_message_info (info, mail)) {
+					if (!batch_changes)
+						batch_changes = camel_folder_change_info_new ();
+					camel_folder_change_info_change_uid (batch_changes, id);
+				}
 
 				g_object_unref (info);
 			} else {
@@ -863,8 +865,10 @@ m365_folder_got_summary_messages_cb (EM365Connection *cnc,
 					   to avoid re-sync on the just added message. */
 					camel_message_info_set_folder_flagged (info, FALSE);
 
-					camel_folder_change_info_add_uid (sdd->changes, id);
-					camel_folder_change_info_recent_uid (sdd->changes, id);
+					if (!batch_changes)
+						batch_changes = camel_folder_change_info_new ();
+					camel_folder_change_info_add_uid (batch_changes, id);
+					camel_folder_change_info_recent_uid (batch_changes, id);
 
 					g_object_unref (info);
 				}
@@ -872,7 +876,19 @@ m365_folder_got_summary_messages_cb (EM365Connection *cnc,
 		}
 	}
 
+	if (batch_removed) {
+		camel_folder_summary_remove_uids (summary, batch_removed);
+		g_ptr_array_unref (batch_removed);
+	}
+
 	camel_folder_thaw (sdd->folder);
+
+	if (batch_changes) {
+		if (camel_folder_change_info_changed (batch_changes))
+			camel_folder_changed (sdd->folder, batch_changes);
+
+		camel_folder_change_info_free (batch_changes);
+	}
 
 	return TRUE;
 }
@@ -889,6 +905,8 @@ m365_folder_refresh_info_sync_real (CamelFolder *folder,
 	CamelStore *parent_store;
 	EM365Connection *cnc = NULL;
 	SummaryDeltaData sdd;
+	GPtrArray *removed_uids = NULL; /* gchar * - from the Camel string pool */
+	CamelFolderChangeInfo *changes = NULL;
 	GError *local_error = NULL;
 	const gchar *folder_id;
 	gchar *curr_delta_link, *new_delta_link = NULL;
@@ -917,8 +935,6 @@ m365_folder_refresh_info_sync_real (CamelFolder *folder,
 	curr_delta_link = camel_m365_folder_summary_dup_delta_link (m365_folder_summary);
 
 	sdd.folder = folder;
-	sdd.changes = NULL;
-	sdd.removed_uids = NULL;
 	sdd.known_uids = NULL;
 
 	if (!curr_delta_link)
@@ -954,32 +970,32 @@ m365_folder_refresh_info_sync_real (CamelFolder *folder,
 		while (g_hash_table_iter_next (&iter, &key, NULL)) {
 			const gchar *uid = key;
 
-			if (!sdd.removed_uids)
-				sdd.removed_uids = g_ptr_array_new_with_free_func ((GDestroyNotify) camel_pstring_free);
-			g_ptr_array_add (sdd.removed_uids, (gpointer) camel_pstring_strdup (uid));
+			if (!removed_uids)
+				removed_uids = g_ptr_array_new_with_free_func ((GDestroyNotify) camel_pstring_free);
+			g_ptr_array_add (removed_uids, (gpointer) camel_pstring_strdup (uid));
 
-			if (!sdd.changes)
-				sdd.changes = camel_folder_change_info_new ();
-			camel_folder_change_info_remove_uid (sdd.changes, uid);
+			if (!changes)
+				changes = camel_folder_change_info_new ();
+			camel_folder_change_info_remove_uid (changes, uid);
 			m365_folder_cache_remove (m365_folder, uid, NULL);
 		}
 	}
 
 	g_clear_pointer (&sdd.known_uids, g_hash_table_unref);
 
-	if (sdd.removed_uids) {
-		camel_folder_summary_remove_uids (folder_summary, sdd.removed_uids);
+	if (removed_uids) {
+		camel_folder_summary_remove_uids (folder_summary, removed_uids);
 
-		g_ptr_array_unref (sdd.removed_uids);
+		g_ptr_array_unref (removed_uids);
 	}
 
 	m365_folder_save_summary (m365_folder);
 
-	if (sdd.changes) {
-		if (camel_folder_change_info_changed (sdd.changes))
-			camel_folder_changed (folder, sdd.changes);
+	if (changes) {
+		if (camel_folder_change_info_changed (changes))
+			camel_folder_changed (folder, changes);
 
-		camel_folder_change_info_free (sdd.changes);
+		camel_folder_change_info_free (changes);
 	}
 
 	if (local_error) {
