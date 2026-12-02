@@ -39,6 +39,8 @@ struct _EBookBackendM365Private {
 	EM365Connection *cnc;
 	gchar *folder_id;
 	GHashTable *view_cancellables; /* gpointer view ~> GCancellable; shares property_lock */
+	GMutex photo_lock;
+	GCancellable *photo_cancellable;
 	EM365FolderKind folder_kind;
 	gboolean cached_for_offline;
 	guint max_people;
@@ -2060,7 +2062,12 @@ ebb_m365_update_cache_for_expression_sync (EBookBackendM365 *bbm365,
 			data->cnc = g_object_ref (bbm365->priv->cnc);
 			data->folder_id = g_strdup (bbm365->priv->folder_id);
 			data->contacts = g_steal_pointer (&contacts);
-			task = g_task_new (bbm365, cancellable, NULL, NULL);
+
+			g_mutex_lock (&bbm365->priv->photo_lock);
+			if (!bbm365->priv->photo_cancellable)
+				bbm365->priv->photo_cancellable = g_cancellable_new ();
+			task = g_task_new (bbm365, bbm365->priv->photo_cancellable, NULL, NULL);
+			g_mutex_unlock (&bbm365->priv->photo_lock);
 			g_task_set_task_data (task, data, ebb_m365_photo_data_free);
 			g_task_run_in_thread (task, ebb_m365_fetch_photos_thread);
 			g_object_unref (task);
@@ -2089,6 +2096,21 @@ ebb_m365_maybe_disconnect_sync (EBookBackendM365 *bbm365,
 	}
 }
 
+static void
+ebb_m365_cancel_photo_downloads (EBookBackendM365 *bbm365)
+{
+	GCancellable *photo_cancellable;
+
+	g_mutex_lock (&bbm365->priv->photo_lock);
+	photo_cancellable = g_steal_pointer (&bbm365->priv->photo_cancellable);
+	g_mutex_unlock (&bbm365->priv->photo_lock);
+
+	if (photo_cancellable) {
+		g_cancellable_cancel (photo_cancellable);
+		g_object_unref (photo_cancellable);
+	}
+}
+
 static gboolean
 ebb_m365_unset_connection_sync (EBookBackendM365 *bbm365,
 				gboolean is_disconnect,
@@ -2098,6 +2120,8 @@ ebb_m365_unset_connection_sync (EBookBackendM365 *bbm365,
 	gboolean success = TRUE;
 
 	g_return_val_if_fail (E_IS_BOOK_BACKEND_M365 (bbm365), FALSE);
+
+	ebb_m365_cancel_photo_downloads (bbm365);
 
 	LOCK (bbm365);
 
@@ -2894,6 +2918,8 @@ e_book_backend_m365_finalize (GObject *object)
 {
 	EBookBackendM365 *bbm365 = E_BOOK_BACKEND_M365 (object);
 
+	ebb_m365_cancel_photo_downloads (bbm365);
+	g_mutex_clear (&bbm365->priv->photo_lock);
 	g_rec_mutex_clear (&bbm365->priv->property_lock);
 	g_hash_table_destroy (bbm365->priv->view_cancellables);
 
@@ -2907,6 +2933,7 @@ e_book_backend_m365_init (EBookBackendM365 *bbm365)
 	bbm365->priv = e_book_backend_m365_get_instance_private (bbm365);
 
 	g_rec_mutex_init (&bbm365->priv->property_lock);
+	g_mutex_init (&bbm365->priv->photo_lock);
 	bbm365->priv->view_cancellables = g_hash_table_new_full (g_direct_hash, g_direct_equal, NULL, g_object_unref);
 
 	g_signal_connect (bbm365, "source-changed",
