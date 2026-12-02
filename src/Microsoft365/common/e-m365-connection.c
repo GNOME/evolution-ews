@@ -3850,7 +3850,7 @@ e_m365_connection_search_contacts_internal_sync (EM365Connection *cnc,
 						 const gchar *user_override, /* for which user, NULL to use the account user */
 						 EM365FolderKind folder_kind,
 						 const gchar *folder_id,
-						 const gchar *search_text,
+						 const GPtrArray *search_terms,
 						 GSList **out_contacts, /* transfer full, EM365Contact * */
 						 GCancellable *cancellable,
 						 GError **error)
@@ -3860,9 +3860,11 @@ e_m365_connection_search_contacts_internal_sync (EM365Connection *cnc,
 	const gchar *api_part = NULL;
 	const gchar *kind_str = NULL;
 	const gchar *kind_path_str = NULL;
-	GString *search_str = NULL;
-	gchar *uri, *filter = NULL, *mail_filter = NULL;
+	const gchar *mail_prop = NULL;
+	GString *filter_str;
+	gchar *uri, *filter = NULL;
 	gboolean success = TRUE;
+	guint ii;
 
 	g_return_val_if_fail (E_IS_M365_CONNECTION (cnc), FALSE);
 	g_return_val_if_fail (folder_kind == E_M365_FOLDER_KIND_CONTACTS ||
@@ -3870,57 +3872,65 @@ e_m365_connection_search_contacts_internal_sync (EM365Connection *cnc,
 			      folder_kind == E_M365_FOLDER_KIND_USERS, FALSE);
 	if (folder_kind == E_M365_FOLDER_KIND_CONTACTS)
 		g_return_val_if_fail (folder_id != NULL, FALSE);
-	g_return_val_if_fail (search_text != NULL, FALSE);
+	g_return_val_if_fail (search_terms != NULL, FALSE);
 	g_return_val_if_fail (out_contacts != NULL, FALSE);
 
 	*out_contacts = NULL;
-
-	if (strchr (search_text, '\'')) {
-		search_str = e_ews_common_utils_str_replace_string (search_text, "'", "''");
-		search_text = search_str->str;
-	}
-
-	if (strchr (search_text, '\"')) {
-		GString *tmp;
-
-		/* remove double quotes */
-		tmp = e_ews_common_utils_str_replace_string (search_text, "\"", "");
-		if (search_str)
-			g_string_free (search_str, TRUE);
-
-		search_str = tmp;
-		search_text = search_str->str;
-	}
 
 	switch (folder_kind) {
 	case E_M365_FOLDER_KIND_CONTACTS:
 		g_return_val_if_fail (folder_id != NULL, FALSE);
 		kind_str = "contactFolders";
 		kind_path_str = "contacts";
-		mail_filter = g_strconcat ("\"emailAddresses:", search_text, "\"", NULL);
+		mail_prop = "emailAddresses";
 		break;
 	case E_M365_FOLDER_KIND_ORG_CONTACTS:
 		api_part = "contacts";
-		mail_filter = g_strconcat ("\"mail:", search_text, "\"", NULL);
+		mail_prop = "mail";
 		break;
 	case E_M365_FOLDER_KIND_USERS:
 		api_part = "users";
-		mail_filter = g_strconcat ("\"mail:", search_text, "\"", NULL);
+		mail_prop = "mail";
 		break;
 	default:
 		g_warn_if_reached ();
 		break;
 	}
 
-	filter = g_strconcat (
-		"\"displayName:", search_text, "\""
-		" OR "
-		"\"givenName:", search_text, "\""
-		" OR "
-		"\"surname:", search_text, "\"",
-		mail_filter ? " OR " : NULL,
-		mail_filter,
-		NULL);
+	filter_str = g_string_new (NULL);
+
+	for (ii = 0; ii < search_terms->len; ii++) {
+		GString *term = e_ews_common_utils_str_replace_string (g_ptr_array_index (search_terms, ii), "'", "''");
+		GString *clean;
+
+		clean = e_ews_common_utils_str_replace_string (term->str, "\"", "");
+		g_string_free (term, TRUE);
+
+		if (!clean->len) {
+			g_string_free (clean, TRUE);
+			continue;
+		}
+
+		if (filter_str->len)
+			g_string_append (filter_str, " AND ");
+
+		g_string_append_printf (filter_str,
+			"(\"displayName:%s\" OR \"givenName:%s\" OR \"surname:%s\"",
+			clean->str, clean->str, clean->str);
+
+		if (mail_prop)
+			g_string_append_printf (filter_str, " OR \"%s:%s\"", mail_prop, clean->str);
+
+		g_string_append_c (filter_str, ')');
+		g_string_free (clean, TRUE);
+	}
+
+	if (!filter_str->len) {
+		g_string_free (filter_str, TRUE);
+		return TRUE;
+	}
+
+	filter = g_string_free (filter_str, FALSE);
 
 	uri = e_m365_connection_construct_uri (cnc, api_part == NULL, user_override, E_M365_API_V1_0, api_part,
 		kind_str,
@@ -3931,9 +3941,6 @@ e_m365_connection_search_contacts_internal_sync (EM365Connection *cnc,
 		"$search", filter,
 		NULL);
 
-	if (search_str)
-		g_string_free (search_str, TRUE);
-	g_free (mail_filter);
 	g_free (filter);
 
 	message = m365_connection_new_soup_message (SOUP_METHOD_GET, uri, CSM_DEFAULT, error);
@@ -4291,13 +4298,13 @@ e_m365_connection_search_contacts_sync (EM365Connection *cnc,
 					const gchar *user_override, /* for which user, NULL to use the account user */
 					EM365FolderKind kind,
 					const gchar *folder_id,
-					const gchar *search_text,
+					const GPtrArray *search_terms,
 					GSList **out_contacts, /* transfer full, EM365Contact * */
 					GCancellable *cancellable,
 					GError **error)
 {
 	return e_m365_connection_search_contacts_internal_sync (cnc, user_override, kind,
-		folder_id, search_text, out_contacts, cancellable, error);
+		folder_id, search_terms, out_contacts, cancellable, error);
 }
 
 /* https://learn.microsoft.com/en-us/graph/api/user-list-people?view=graph-rest-1.0&tabs=http */

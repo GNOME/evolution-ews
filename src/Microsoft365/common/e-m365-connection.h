@@ -448,7 +448,7 @@ gboolean	e_m365_connection_search_contacts_sync
 						 const gchar *user_override, /* for which user, NULL to use the account user */
 						 EM365FolderKind kind,
 						 const gchar *folder_id,
-						 const gchar *search_text,
+						 const GPtrArray *search_terms,
 						 GSList **out_contacts, /* transfer full, EM365Contact * */
 						 GCancellable *cancellable,
 						 GError **error);

@@ -1605,8 +1605,28 @@ ebb_m365_contact_to_json_2nd_go_locked (EBookBackendM365 *bbm365,
 
 typedef struct {
 	gboolean is_autocompletion;
-	gchar *auto_comp_str;
+	GPtrArray *terms;
 } EM365SExpData;
+
+static void
+ebb_m365_sexp_data_add_term (EM365SExpData *sdata,
+			     const gchar *str)
+{
+	guint ii;
+
+	if (!str || !*str)
+		return;
+
+	if (!sdata->terms)
+		sdata->terms = g_ptr_array_new_with_free_func (g_free);
+
+	for (ii = 0; ii < sdata->terms->len; ii++) {
+		if (!g_ascii_strcasecmp (g_ptr_array_index (sdata->terms, ii), str))
+			return;
+	}
+
+	g_ptr_array_add (sdata->terms, g_strdup (str));
+}
 
 static ESExpResult *
 ebb_m365_func_not (ESExp *f,
@@ -1706,10 +1726,8 @@ ebb_m365_func_contains (struct _ESExp *f,
 
 	if (!g_ascii_strcasecmp (propname, "full_name") || !g_ascii_strcasecmp (propname, "email") ||
 	    (str && *str && !g_ascii_strcasecmp (propname, "x-evolution-any-field"))) {
-		if (!sdata->auto_comp_str) {
-			sdata->auto_comp_str = g_strdup (str);
-			sdata->is_autocompletion = TRUE;
-		}
+		sdata->is_autocompletion = TRUE;
+		ebb_m365_sexp_data_add_term (sdata, str);
 	}
 
 	r = e_sexp_result_new (f, ESEXP_RES_BOOL);
@@ -1742,10 +1760,8 @@ ebb_m365_func_beginswith (struct _ESExp *f,
 
 	if (!g_ascii_strcasecmp (propname, "full_name") || !g_ascii_strcasecmp (propname, "email") ||
 	    (str && *str && !g_ascii_strcasecmp (propname, "x-evolution-any-field"))) {
-		if (!sdata->auto_comp_str) {
-			sdata->auto_comp_str = g_strdup (str);
-			sdata->is_autocompletion = TRUE;
-		}
+		sdata->is_autocompletion = TRUE;
+		ebb_m365_sexp_data_add_term (sdata, str);
 	}
 
 	r = e_sexp_result_new (f, ESEXP_RES_BOOL);
@@ -1782,11 +1798,11 @@ static struct {
 	{ "exists", ebb_m365_func_exists, 0}
 };
 
-static gchar *
-ebb_m365_expr_to_search_text (const gchar *query)
+static GPtrArray *
+ebb_m365_expr_to_search_terms (const gchar *query)
 {
 	ESExp *sexp;
-	gchar *text = NULL;
+	GPtrArray *terms = NULL;
 	EM365SExpData sdata;
 	guint ii;
 
@@ -1812,18 +1828,20 @@ ebb_m365_expr_to_search_text (const gchar *query)
 
 		r = e_sexp_eval (sexp);
 		if (r) {
-			if (sdata.is_autocompletion && sdata.auto_comp_str && *sdata.auto_comp_str)
-				text = sdata.auto_comp_str;
-			else
-				g_free (sdata.auto_comp_str);
+			if (sdata.is_autocompletion && sdata.terms) {
+				terms = sdata.terms;
+				sdata.terms = NULL;
+			}
 		}
 
 		e_sexp_result_free (sexp, r);
 	}
 
 	g_object_unref (sexp);
+	if (sdata.terms)
+		g_ptr_array_unref (sdata.terms);
 
-	return text;
+	return terms;
 }
 
 static void
@@ -1961,7 +1979,7 @@ ebb_m365_update_cache_for_expression_sync (EBookBackendM365 *bbm365,
 {
 	EBookCache *book_cache;
 	GSList *contacts = NULL; /* EM365Contact * */
-	gchar *text;
+	GPtrArray *terms;
 	gboolean success = TRUE;
 
 	if (bbm365->priv->cached_for_offline ||
@@ -1972,23 +1990,23 @@ ebb_m365_update_cache_for_expression_sync (EBookBackendM365 *bbm365,
 	if (!expr || !*expr || g_ascii_strcasecmp (expr, "(contains \"x-evolution-any-field\" \"\")") == 0)
 		return success;
 
-	text = ebb_m365_expr_to_search_text (expr);
-	if (!text || !*text) {
-		g_free (text);
+	terms = ebb_m365_expr_to_search_terms (expr);
+	if (!terms || !terms->len) {
+		g_clear_pointer (&terms, g_ptr_array_unref);
 		return success;
 	}
 
 	book_cache = e_book_meta_backend_ref_cache (E_BOOK_META_BACKEND (bbm365));
 	if (!E_IS_BOOK_CACHE (book_cache)) {
 		g_warn_if_fail (E_IS_BOOK_CACHE (book_cache));
-		g_free (text);
+		g_ptr_array_unref (terms);
 		return FALSE;
 	}
 
 	LOCK (bbm365);
 
 	success = e_book_meta_backend_ensure_connected_sync (E_BOOK_META_BACKEND (bbm365), cancellable, error) &&
-		e_m365_connection_search_contacts_sync (bbm365->priv->cnc, NULL, bbm365->priv->folder_kind, bbm365->priv->folder_id, text, &contacts, cancellable, error);
+		e_m365_connection_search_contacts_sync (bbm365->priv->cnc, NULL, bbm365->priv->folder_kind, bbm365->priv->folder_id, terms, &contacts, cancellable, error);
 
 	if (success && contacts) {
 		EBookBackend *book_backend = E_BOOK_BACKEND (bbm365);
@@ -2053,7 +2071,7 @@ ebb_m365_update_cache_for_expression_sync (EBookBackendM365 *bbm365,
 
 	g_slist_free_full (contacts, (GDestroyNotify) json_object_unref);
 	g_clear_object (&book_cache);
-	g_free (text);
+	g_ptr_array_unref (terms);
 
 	return success;
 }
