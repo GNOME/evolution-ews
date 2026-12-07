@@ -676,7 +676,7 @@ camel_m365_utils_add_message_flags (JsonBuilder *builder,
 {
 	const gchar *follow_up;
 	guint32 flags = 0;
-	gboolean important = FALSE;
+	EM365ImportanceType importance = E_M365_IMPORTANCE_NOT_SET;
 
 	if (info) {
 		const CamelNamedFlags *user_flags;
@@ -731,22 +731,28 @@ camel_m365_utils_add_message_flags (JsonBuilder *builder,
 	if (message) {
 		CamelMedium *medium = CAMEL_MEDIUM (message);
 		const gchar *value;
+		gint priority;
 
+		importance = E_M365_IMPORTANCE_NORMAL;
 		value = camel_medium_get_header (medium, "X-Priority");
+		priority = value ? camel_header_decode_int (&value) : 0;
 
-		if (g_strcmp0 (value, "1") == 0) {
-			value = camel_medium_get_header (medium, "Importance");
+		if (priority == 1 || priority == 2)
+			importance = E_M365_IMPORTANCE_HIGH;
+		else if (priority == 4 || priority == 5)
+			importance = E_M365_IMPORTANCE_LOW;
 
-			if (value && g_ascii_strcasecmp (value, "High") == 0)
-				important = TRUE;
-		}
-
-		value = camel_medium_get_header (medium, "X-Message-Flag");
-		if (value)
-			flags |= CAMEL_MESSAGE_FLAGGED;
+		value = camel_medium_get_header (medium, "Importance");
+		if (value && g_ascii_strcasecmp (value, "High") == 0)
+			importance = E_M365_IMPORTANCE_HIGH;
+		else if (value && g_ascii_strcasecmp (value, "Low") == 0)
+			importance = E_M365_IMPORTANCE_LOW;
+		else if (value && g_ascii_strcasecmp (value, "Normal") == 0)
+			importance = E_M365_IMPORTANCE_NORMAL;
 	}
 
-	e_m365_mail_message_add_importance (builder, important ? E_M365_IMPORTANCE_HIGH : E_M365_IMPORTANCE_NORMAL);
+	if (importance != E_M365_IMPORTANCE_NOT_SET)
+		e_m365_mail_message_add_importance (builder, importance);
 	e_m365_mail_message_add_is_read (builder, (flags & CAMEL_MESSAGE_SEEN) != 0);
 
 	follow_up = camel_message_info_get_user_tag (info, "follow-up");
@@ -791,7 +797,11 @@ camel_m365_utils_add_message_flags (JsonBuilder *builder,
 			g_free (text);
 		}
 	} else {
-		e_m365_followup_flag_add_flag_status (builder, E_M365_FOLLOWUP_FLAG_STATUS_NOT_FLAGGED);
+		gboolean flagged = (flags & CAMEL_MESSAGE_FLAGGED) != 0 ||
+			(message && camel_medium_get_header (CAMEL_MEDIUM (message), "X-Message-Flag"));
+
+		e_m365_followup_flag_add_flag_status (builder, flagged ?
+			E_M365_FOLLOWUP_FLAG_STATUS_FLAGGED : E_M365_FOLLOWUP_FLAG_STATUS_NOT_FLAGGED);
 	}
 
 	e_m365_mail_message_end_flag (builder);

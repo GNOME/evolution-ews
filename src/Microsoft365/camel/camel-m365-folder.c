@@ -509,7 +509,8 @@ m365_folder_update_message_info (CamelMessageInfo *mi,
 	if (e_m365_mail_message_get_is_read (mail))
 		flags |= CAMEL_MESSAGE_SEEN;
 
-	if (e_m365_mail_message_get_importance (mail) == E_M365_IMPORTANCE_HIGH)
+	followup_flag = e_m365_mail_message_get_flag (mail);
+	if (followup_flag && e_m365_followup_flag_get_flag_status (followup_flag) == E_M365_FOLLOWUP_FLAG_STATUS_FLAGGED)
 		flags |= CAMEL_MESSAGE_FLAGGED;
 
 	i64 = e_m365_json_get_integer_single_value_extended_property (mail, E_M365_PT_ICON_INDEX, 0);
@@ -548,7 +549,6 @@ m365_folder_update_message_info (CamelMessageInfo *mi,
 		}
 	}
 
-	followup_flag = e_m365_mail_message_get_flag (mail);
 	if (followup_flag) {
 		EM365DateTimeWithZone *completed_datetime, *due_by_datetime;
 		time_t completed_tt = (time_t) 0, due_by_tt = (time_t) 0;
@@ -690,6 +690,20 @@ m365_folder_new_message_info_from_mail_message (CamelFolder *folder,
 
 			if (name && *name)
 				camel_name_value_array_append (headers, name, value ? value : "");
+		}
+
+		/* Expose the server importance as X-Priority, unless the message already has one */
+		if (!camel_name_value_array_get_named (headers, CAMEL_COMPARE_CASE_INSENSITIVE, "X-Priority")) {
+			switch (e_m365_mail_message_get_importance (mail)) {
+			case E_M365_IMPORTANCE_HIGH:
+				camel_name_value_array_append (headers, "X-Priority", "1");
+				break;
+			case E_M365_IMPORTANCE_LOW:
+				camel_name_value_array_append (headers, "X-Priority", "5");
+				break;
+			default:
+				break;
+			}
 		}
 
 		if (camel_name_value_array_get_length (headers)) {
