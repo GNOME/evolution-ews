@@ -39,6 +39,9 @@ which needs to be better organized via functions */
 
 #define EWS_MAX_FETCH_COUNT 100
 
+#define EWS_BODY_SEARCH_PAGE_SIZE 500
+#define EWS_BODY_SEARCH_MAX_MATCHES 5000
+
 #define MAX_ATTACHMENT_SIZE 1*1024*1024   /*In bytes*/
 
 /* there are written more follow-up flags, but it's read only few of them */
@@ -3057,6 +3060,75 @@ ews_cmp_uids (CamelFolder *folder,
 }
 
 static gboolean
+ews_find_body_items (EEwsConnection *connection,
+		     EwsFolderId *fid,
+		     const gchar *expression,
+		     GSList **out_items,
+		     GCancellable *cancellable,
+		     GError **error)
+{
+	GSList *all = NULL;
+	gchar *previous_first_id = NULL;
+	guint offset = 0;
+	gboolean success = TRUE;
+
+	while (offset < EWS_BODY_SEARCH_MAX_MATCHES) {
+		GSList *page_items = NULL;
+		EEwsItem *item;
+		const EwsId *id;
+		const gchar *first_id;
+		gboolean includes_last_item = TRUE;
+		guint page_size;
+		guint page_length;
+
+		page_size = EWS_BODY_SEARCH_PAGE_SIZE;
+		if (offset + page_size > EWS_BODY_SEARCH_MAX_MATCHES)
+			page_size = EWS_BODY_SEARCH_MAX_MATCHES - offset;
+
+		success = e_ews_connection_find_folder_items_indexed_sync (
+			connection, EWS_PRIORITY_MEDIUM,
+			fid, "IdOnly", NULL, NULL, expression, NULL,
+			E_EWS_FOLDER_TYPE_MAILBOX, page_size, offset,
+			&includes_last_item, &page_items,
+			e_ews_query_to_restriction,
+			cancellable, error);
+		if (!success) {
+			g_slist_free_full (all, g_object_unref);
+			all = NULL;
+			break;
+		}
+
+		if (!page_items)
+			break;
+
+		item = page_items->data;
+		id = item ? e_ews_item_get_id (item) : NULL;
+		first_id = id ? id->id : NULL;
+
+		if (first_id && previous_first_id && g_strcmp0 (first_id, previous_first_id) == 0) {
+			g_slist_free_full (page_items, g_object_unref);
+			break;
+		}
+
+		g_free (previous_first_id);
+		previous_first_id = g_strdup (first_id);
+
+		page_length = g_slist_length (page_items);
+		all = g_slist_concat (all, page_items);
+
+		if (includes_last_item || page_length == 0)
+			break;
+
+		offset += page_length;
+	}
+
+	g_free (previous_first_id);
+	*out_items = all;
+
+	return success;
+}
+
+static gboolean
 ews_search_body_sync (CamelFolder *folder,
 		      /* const */ GPtrArray *words, /* gchar * */
 		      GPtrArray **out_uids, /* gchar * */
@@ -3105,7 +3177,6 @@ ews_search_body_sync (CamelFolder *folder,
 		if (can_search) {
 			EwsFolderId *fid;
 			GSList *found_items = NULL;
-			gboolean includes_last_item = FALSE;
 			GString *expression;
 			guint ii;
 
@@ -3131,12 +3202,8 @@ ews_search_body_sync (CamelFolder *folder,
 			if (words->len >= 2)
 				g_string_append_c (expression, ')');
 
-			success = e_ews_connection_find_folder_items_sync (
-				connection, EWS_PRIORITY_MEDIUM,
-				fid, "IdOnly", NULL, NULL, expression->str, NULL,
-				E_EWS_FOLDER_TYPE_MAILBOX, &includes_last_item, &found_items,
-				e_ews_query_to_restriction,
-				cancellable, error);
+			success = ews_find_body_items (connection, fid, expression->str,
+				&found_items, cancellable, error);
 			if (success) {
 				GPtrArray *matches = NULL;
 				const GSList *link;
