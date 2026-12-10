@@ -5548,7 +5548,7 @@ e_m365_connection_get_event_instance_id_sync (EM365Connection *cnc,
 				EM365DateTimeWithZone *start_datetime;
 
 				event = link->data;
-				if (event)
+				if (!event)
 					continue;
 
 				start_datetime = e_m365_event_get_start (event);
