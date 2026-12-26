@@ -1,0 +1,1861 @@
+# Azerbaijani translation for evolution-ews.
+# Copyright (C) 2026 evolution-ews's COPYRIGHT HOLDER
+# This file is distributed under the same license as the evolution-ews package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: evolution-ews master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/evolution-ews/issues/\n"
+"POT-Creation-Date: 2026-12-10 17:04+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../org.gnome.Evolution-ews.metainfo.xml.in.h:1 ../src/EWS/camel/camel-ews-provider.c:66 ../src/EWS/evolution/e-ews-config-lookup.c:221 ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:118
+msgid "Exchange Web Services"
+msgstr "Exchange Web Services"
+
+#: ../org.gnome.Evolution-ews.metainfo.xml.in.h:2 ../src/EWS/camel/camel-ews-provider.c:67
+msgid "For accessing Exchange servers using Web Services"
+msgstr "Exchange serverlərinə Web Services ilə daxil olmaq üçün"
+
+#: ../src/common/e-ews-common-utils.c:116
+#, c-format
+msgid "Invalid folder URI “%s”"
+msgstr "Etibarsız qovluq URI-si “%s”"
+
+#: ../src/common/e-ms-oapxbc-util.c:43
+msgid "Failed to create MS OAPXBC app: "
+msgstr "MS OAPXBC tətbiqini yaratmaq mümkün olmadı: "
+
+#: ../src/common/e-ms-oapxbc-util.c:51
+msgid "Failed to get accounts: "
+msgstr "Hesabları almaq mümkün olmadı: "
+
+#: ../src/common/e-ms-oapxbc-util.c:78
+#, c-format
+msgid "No account found for user '%s'"
+msgstr "'%s' istifadəçisi üçün hesab tapılmadı"
+
+#: ../src/EWS/addressbook/e-book-backend-ews.c:2883
+msgid "Fetching contact photos…"
+msgstr "Əlaqələrin şəkilləri alınır…"
+
+#: ../src/EWS/addressbook/e-book-backend-ews.c:4068
+msgid "Failed to update GAL:"
+msgstr "GAL-ı yeniləmək mümkün olmadı:"
+
+#: ../src/EWS/addressbook/e-book-backend-ews.c:4235
+msgid "Cannot save contact list, it’s only supported on EWS Server 2010 or later"
+msgstr "Əlaqə siyahısını saxlamaq olmur, bu yalnız EWS Server 2010 və ya sonrakı versiyalarda dəstəklənir"
+
+#: ../src/EWS/addressbook/e-book-backend-ews.c:4333
+msgid "Failed to set contact photo:"
+msgstr "Əlaqənin şəklini təyin etmək mümkün olmadı:"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:2087
+msgctxt "FreeBusyType"
+msgid "Free"
+msgstr "Boş"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:2089
+msgctxt "FreeBusyType"
+msgid "Busy"
+msgstr "Məşğul"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:2091
+msgctxt "FreeBusyType"
+msgid "Out of Office"
+msgstr "İş yerində deyil"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:2093
+msgctxt "FreeBusyType"
+msgid "Tentative"
+msgstr "Şərti"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:2690 ../src/EWS/calendar/e-cal-backend-ews.c:2964
+msgid "Cannot determine EWS ItemId"
+msgstr "EWS ItemId-ni müəyyən etmək olmur"
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:3261 ../src/EWS/calendar/e-cal-backend-ews.c:3972
+msgid "Cannot create meetings organized by other users in an Exchange Web Services calendar."
+msgstr "Exchange Web Services təqvimində başqa istifadəçilərin təşkil etdiyi iclasları yaratmaq olmur."
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:3298
+msgid "Online meeting can be created only in the main user Calendar."
+msgstr "Onlayn iclas yalnız əsas istifadəçi təqvimində yaradıla bilər."
+
+#: ../src/EWS/calendar/e-cal-backend-ews.c:3960 ../src/Microsoft365/calendar/e-cal-backend-m365.c:1712
+#, c-format
+msgid "Cannot find user “%s” between attendees"
+msgstr "İştirakçılar arasında “%s” istifadəçisi tapılmır"
+
+#: ../src/EWS/calendar/e-cal-backend-ews-m365.c:39
+msgid "Cannot connect to the server, repeat the action once you login to the server."
+msgstr "Serverə qoşulmaq olmur, serverə daxil olduqdan sonra gedişatı təkrarlayın."
+
+#. Translators: The '%s' is replaced with a UID of the collection source
+#: ../src/EWS/calendar/e-cal-backend-ews-m365.c:147
+#, c-format
+msgid "Cannot find Microsoft365 helper source for calendar “%s”"
+msgstr "“%s” təqvimi üçün Microsoft365 köməkçi mənbəyi tapılmır"
+
+#: ../src/EWS/calendar/e-cal-backend-ews-utils.c:2354
+msgid "Invalid occurrence ID"
+msgstr "Etibarsız təkrar ID-si"
+
+#: ../src/EWS/camel/camel-ews-folder.c:360
+#, c-format
+msgid "Unable to open mimecontent temporary file!"
+msgstr "Müvəqqəti mimecontent faylını açmaq olmur!"
+
+#: ../src/EWS/camel/camel-ews-folder.c:368
+#, c-format
+msgid "Unable to generate parser from mimecontent!"
+msgstr "mimecontent-dən təhlilçi yaratmaq olmur!"
+
+#: ../src/EWS/camel/camel-ews-folder.c:377
+#, c-format
+msgid "Unable to parse meeting request mimecontent!"
+msgstr "İclas sorğusunun mimecontent-ini təhlil etmək olmur!"
+
+#: ../src/EWS/camel/camel-ews-folder.c:490 ../src/EWS/camel/camel-ews-folder.c:703
+#, c-format
+msgid "Unable to create cache file"
+msgstr "Keş faylını yaratmaq olmur"
+
+#: ../src/EWS/camel/camel-ews-folder.c:820 ../src/EWS/camel/camel-ews-folder.c:964
+#, c-format
+msgid "Unable to create cache path “%s”: %s"
+msgstr "“%s” keş yolunu yaratmaq olmur: %s"
+
+#. Translators: The first %s consists of the source file name,
+#. the second %s of the destination file name and
+#. the third %s of the error message.
+#: ../src/EWS/camel/camel-ews-folder.c:978
+#, c-format
+msgid "Failed to move message cache file from “%s” to “%s”: %s"
+msgstr "Mesaj keşi faylını “%s” yerindən “%s” yerinə köçürmək mümkün olmadı: %s"
+
+#: ../src/EWS/camel/camel-ews-folder.c:1891 ../src/Microsoft365/camel/camel-m365-folder.c:2002
+#, c-format
+msgid "Could not load summary for “%s”"
+msgstr "“%s” üçün xülasəni yükləmək mümkün olmadı"
+
+#: ../src/EWS/camel/camel-ews-folder.c:2342
+#, c-format
+msgid "Refreshing folder “%s”"
+msgstr "“%s” qovluğu yenilənir"
+
+#: ../src/EWS/camel/camel-ews-folder.c:2554
+#, c-format
+msgid "Cannot perform actions on the folder while in offline mode"
+msgstr "Oflayn rejimdə qovluq üzərində gedişat yerinə yetirmək olmur"
+
+#: ../src/EWS/camel/camel-ews-folder.c:3403 ../src/Microsoft365/camel/camel-m365-folder.c:1853
+msgid "Apply message _filters to this folder"
+msgstr "Bu qovluğa mesaj _süzgəclərini tətbiq et"
+
+#: ../src/EWS/camel/camel-ews-folder.c:3415 ../src/Microsoft365/camel/camel-m365-folder.c:1865
+msgid "Always check for _new mail in this folder"
+msgstr "Bu qovluqda _yeni poçtu həmişə yoxla"
+
+#: ../src/EWS/camel/camel-ews-provider.c:26 ../src/Microsoft365/camel/camel-m365-provider.c:20
+msgid "Checking for new mail"
+msgstr "Yeni poçt yoxlanılır"
+
+#: ../src/EWS/camel/camel-ews-provider.c:28 ../src/Microsoft365/camel/camel-m365-provider.c:22
+msgid "C_heck for new messages in all folders"
+msgstr "Bütün qovluqlarda yeni mesajları _yoxla"
+
+#: ../src/EWS/camel/camel-ews-provider.c:30
+msgid "_Listen for server change notifications"
+msgstr "Serverin dəyişiklik bildirişlərini _dinlə"
+
+#: ../src/EWS/camel/camel-ews-provider.c:33 ../src/Microsoft365/camel/camel-m365-provider.c:25
+msgid "Options"
+msgstr "Seçimlər"
+
+#: ../src/EWS/camel/camel-ews-provider.c:35 ../src/Microsoft365/camel/camel-m365-provider.c:27
+msgid "_Apply filters to new messages in Inbox on this server"
+msgstr "Bu serverdə Gələnlər qovluğundakı yeni mesajlara süzgəcləri _tətbiq et"
+
+#: ../src/EWS/camel/camel-ews-provider.c:37 ../src/Microsoft365/camel/camel-m365-provider.c:29
+msgid "Check new messages for _Junk contents"
+msgstr "Yeni mesajlarda _spam olub-olmadığını yoxla"
+
+#: ../src/EWS/camel/camel-ews-provider.c:39 ../src/Microsoft365/camel/camel-m365-provider.c:31
+msgid "Only check for Junk messages in the IN_BOX folder"
+msgstr "Spam mesajları yalnız _Gələnlər qovluğunda yoxla"
+
+#: ../src/EWS/camel/camel-ews-provider.c:41 ../src/Microsoft365/camel/camel-m365-provider.c:33
+msgid "Synchroni_ze remote mail locally in all folders"
+msgstr "Uzaq poçtu bütün qovluqlarda yerli _eyniləşdir"
+
+#: ../src/EWS/camel/camel-ews-provider.c:44
+msgid "Show _Public Folders beside user folders"
+msgstr "_Açıq qovluqları istifadəçi qovluqları ilə yanaşı göstər"
+
+#: ../src/EWS/camel/camel-ews-provider.c:47 ../src/Microsoft365/camel/camel-m365-provider.c:37
+msgid "Connection"
+msgstr "Bağlantı"
+
+#. Translators: '%s' is preplaced with a widget, where "
+#. * user can select how long the timeout should be.
+#: ../src/EWS/camel/camel-ews-provider.c:51 ../src/Microsoft365/camel/camel-m365-provider.c:41
+#, c-format
+msgid "Connection _timeout (in seconds) %s"
+msgstr "Bağlantının _vaxt həddi (saniyə ilə) %s"
+
+#: ../src/EWS/camel/camel-ews-provider.c:53 ../src/Microsoft365/camel/camel-m365-provider.c:43
+msgid "Numbe_r of concurrent connections to use"
+msgstr "Eyni vaxtda istifadə ediləcək _bağlantıların sayı"
+
+#: ../src/EWS/camel/camel-ews-provider.c:55 ../src/Microsoft365/camel/camel-m365-provider.c:45
+msgid "Override _User-Agent header value"
+msgstr "_User-Agent başlığının dəyərini əvəz et"
+
+#: ../src/EWS/camel/camel-ews-provider.c:58
+msgid "Al_ways connect with HTTP/1"
+msgstr "_Həmişə HTTP/1 ilə qoşul"
+
+#: ../src/EWS/camel/camel-ews-provider.c:75
+msgid "NTLM"
+msgstr "NTLM"
+
+#: ../src/EWS/camel/camel-ews-provider.c:76
+msgid "This option will connect to the Exchange server using a plaintext password with NTLM authentication."
+msgstr "Bu seçim Exchange serverinə NTLM kimlik doğrulaması ilə, açıq mətn şifrəsi istifadə edərək qoşulacaq."
+
+#: ../src/EWS/camel/camel-ews-provider.c:83
+msgid "Basic"
+msgstr "Əsas"
+
+#: ../src/EWS/camel/camel-ews-provider.c:84
+msgid "This option will connect to the Exchange server using a plaintext password with Basic authentication."
+msgstr "Bu seçim Exchange serverinə Basic kimlik doğrulaması ilə, açıq mətn şifrəsi istifadə edərək qoşulacaq."
+
+#: ../src/EWS/camel/camel-ews-provider.c:91
+msgid "Kerberos"
+msgstr "Kerberos"
+
+#: ../src/EWS/camel/camel-ews-provider.c:92
+msgid "This option will connect to the Exchange server using a Kerberos/GSSAPI authentication."
+msgstr "Bu seçim Exchange serverinə Kerberos/GSSAPI kimlik doğrulaması ilə qoşulacaq."
+
+#: ../src/EWS/camel/camel-ews-store.c:313 ../src/Microsoft365/camel/camel-m365-store.c:79
+#, c-format
+msgid "Session has no storage path"
+msgstr "Seansın saxlama yolu yoxdur"
+
+#. Translators: This composes a "Public Folders" folder name for case when
+#. * user has such in his store already. The %s is replaced with "Public Folders",
+#. * the %d with counter, thus it composes name like "Public Folders_1"
+#: ../src/EWS/camel/camel-ews-store.c:350
+#, c-format
+msgctxt "PublicFolders"
+msgid "%s_%d"
+msgstr "%s_%d"
+
+#. Translators: This composes a "Foreign Folders" folder name for case when
+#. * user has such in his store already. The %s is replaced with "Foreign Folders",
+#. * the %d with counter, thus it composes name like "Foreign Folders_1"
+#: ../src/EWS/camel/camel-ews-store.c:503
+#, c-format
+msgctxt "ForeignFolders"
+msgid "%s_%d"
+msgstr "%s_%d"
+
+#: ../src/EWS/camel/camel-ews-store.c:645 ../src/EWS/camel/camel-ews-store.c:1469 ../src/Microsoft365/camel/camel-m365-store.c:517 ../src/Microsoft365/camel/camel-m365-store.c:604
+msgid "Checking “Out of Office” settings"
+msgstr "“İş yerində deyil” tənzimləmələri yoxlanılır"
+
+#: ../src/EWS/camel/camel-ews-store.c:1475
+msgid "Look up Exchange server categories"
+msgstr "Exchange serverinin kateqoriyalarını axtar"
+
+#. Translators: The "%s" is a service URL, provided by the server
+#: ../src/EWS/camel/camel-ews-store.c:1547
+#, c-format
+msgid "Password will expire in %d day. Open “%s” to change it."
+msgid_plural "Password will expire in %d days. Open “%s” to change it."
+msgstr[0] "Şifrənin vaxtı %d günə bitəcək. Onu dəyişmək üçün “%s” açın."
+msgstr[1] "Şifrənin vaxtı %d günə bitəcək. Onu dəyişmək üçün “%s” açın."
+
+#: ../src/EWS/camel/camel-ews-store.c:1553
+#, c-format
+msgid "Password will expire in one day."
+msgid_plural "Password will expire in %d days."
+msgstr[0] "Şifrənin vaxtı bir günə bitəcək."
+msgstr[1] "Şifrənin vaxtı %d günə bitəcək."
+
+#: ../src/EWS/camel/camel-ews-store.c:1779
+msgid "Updating foreign folder structure"
+msgstr "Başqa istifadəçilərin qovluq strukturu yenilənir"
+
+#: ../src/EWS/camel/camel-ews-store.c:1917
+msgid "Updating foreign folders"
+msgstr "Başqa istifadəçilərin qovluqları yenilənir"
+
+#: ../src/EWS/camel/camel-ews-store.c:2334 ../src/Microsoft365/camel/camel-m365-store.c:708
+#, c-format
+msgid "No such folder: %s"
+msgstr "Belə qovluq yoxdur: %s"
+
+#: ../src/EWS/camel/camel-ews-store.c:2680
+msgid "Cannot list EWS public folders in offline mode"
+msgstr "Oflayn rejimdə EWS açıq qovluqlarını sadalamaq olmur"
+
+#: ../src/EWS/camel/camel-ews-store.c:2753
+msgid "Cannot find any EWS public folders"
+msgstr "EWS açıq qovluğu tapılmır"
+
+#: ../src/EWS/camel/camel-ews-store.c:2865 ../src/Microsoft365/camel/camel-m365-store.c:771
+#, c-format
+msgid "Cannot create folder “%s”, folder already exists"
+msgstr "“%s” qovluğunu yaratmaq olmur, qovluq artıq mövcuddur"
+
+#: ../src/EWS/camel/camel-ews-store.c:2880
+#, c-format
+msgid "Parent folder %s does not exist"
+msgstr "%s ana qovluğu mövcud deyil"
+
+#: ../src/EWS/camel/camel-ews-store.c:2890
+#, c-format
+msgid "Cannot create folder under “%s”, it is used for folders of other users only"
+msgstr "“%s” altında qovluq yaratmaq olmur, o, yalnız başqa istifadəçilərin qovluqları üçündür"
+
+#: ../src/EWS/camel/camel-ews-store.c:2900
+#, c-format
+msgid "Cannot create folder under “%s”, it is used for public folders only"
+msgstr "“%s” altında qovluq yaratmaq olmur, o, yalnız açıq qovluqlar üçündür"
+
+#: ../src/EWS/camel/camel-ews-store.c:3007 ../src/Microsoft365/camel/camel-m365-store.c:956
+#, c-format
+msgid "Folder does not exist"
+msgstr "Qovluq mövcud deyil"
+
+#: ../src/EWS/camel/camel-ews-store.c:3017
+#, c-format
+msgid "Cannot remove folder “%s”, it is used for folders of other users only"
+msgstr "“%s” qovluğunu silmək olmur, o, yalnız başqa istifadəçilərin qovluqları üçündür"
+
+#: ../src/EWS/camel/camel-ews-store.c:3028
+#, c-format
+msgid "Cannot remove folder “%s”, it is used for public folders only"
+msgstr "“%s” qovluğunu silmək olmur, o, yalnız açıq qovluqlar üçündür"
+
+#: ../src/EWS/camel/camel-ews-store.c:3183 ../src/EWS/camel/camel-ews-store.c:3310
+#, c-format
+msgid "Folder %s does not exist"
+msgstr "%s qovluğu mövcud deyil"
+
+#: ../src/EWS/camel/camel-ews-store.c:3219
+msgid "Cannot move a foreign folder"
+msgstr "Başqa istifadəçinin qovluğunu köçürmək olmur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3236
+#, c-format
+msgid "No change key record for folder %s"
+msgstr "%s qovluğu üçün dəyişiklik açarı yazısı yoxdur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3266
+#, c-format
+msgid "Cannot both rename and move a folder at the same time"
+msgstr "Qovluğu eyni vaxtda həm köçürmək, həm də adını dəyişmək olmur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3297 ../src/EWS/camel/camel-ews-store.c:3320
+#, c-format
+msgid "Cannot find folder ID for parent folder %s"
+msgstr "%s ana qovluğu üçün qovluq ID-si tapılmır"
+
+#. convert well-known names to their non-localized form
+#: ../src/EWS/camel/camel-ews-store.c:3310 ../src/EWS/camel/camel-ews-store.c:3320 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:474 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:758
+msgid "Inbox"
+msgstr "Gələnlər"
+
+#: ../src/EWS/camel/camel-ews-store.c:3369 ../src/EWS/camel/camel-ews-transport.c:292
+#, c-format
+msgid "Exchange server %s"
+msgstr "Exchange serveri %s"
+
+#: ../src/EWS/camel/camel-ews-store.c:3372
+#, c-format
+msgid "Exchange service for %s on %s"
+msgstr "%2$s üzərində %1$s üçün Exchange xidməti"
+
+#: ../src/EWS/camel/camel-ews-store.c:3436 ../src/Microsoft365/camel/camel-m365-store.c:1542
+msgid "Could not locate Inbox folder"
+msgstr "Gələnlər qovluğunu tapmaq mümkün olmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3448 ../src/Microsoft365/camel/camel-m365-store.c:1554
+msgid "Could not locate Trash folder"
+msgstr "Zibil qutusunu tapmaq mümkün olmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3485 ../src/Microsoft365/camel/camel-m365-store.c:1592
+msgid "Could not locate Junk folder"
+msgstr "Spam qovluğunu tapmaq mümkün olmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3677 ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:60
+msgid "Cannot subscribe EWS folders in offline mode"
+msgstr "Oflayn rejimdə EWS qovluqlarına abunə olmaq olmur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3700
+#, c-format
+msgid "Cannot subscribe folder “%s”, no public folder available"
+msgstr "“%s” qovluğuna abunə olmaq olmur, açıq qovluq yoxdur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3710
+#, c-format
+msgid "Cannot subscribe folder “%s”, folder not found"
+msgstr "“%s” qovluğuna abunə olmaq olmur, qovluq tapılmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3719
+#, c-format
+msgid "Cannot subscribe folder “%s”, folder ID not found"
+msgstr "“%s” qovluğuna abunə olmaq olmur, qovluq ID-si tapılmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3730
+#, c-format
+msgid "Cannot subscribe folder “%s”, public folder root not found"
+msgstr "“%s” qovluğuna abunə olmaq olmur, açıq qovluqların kökü tapılmadı"
+
+#: ../src/EWS/camel/camel-ews-store.c:3806
+msgid "Cannot unsubscribe EWS folders in offline mode"
+msgstr "Oflayn rejimdə EWS qovluqlarından abunəliyi ləğv etmək olmur"
+
+#: ../src/EWS/camel/camel-ews-store.c:3917 ../src/Microsoft365/camel/camel-m365-store.c:1900 ../src/Microsoft365/camel/camel-m365-store.c:1913
+#, c-format
+msgid "You must be working online to complete this operation"
+msgstr "Bu əməliyyatı tamamlamaq üçün onlayn işləməlisiniz"
+
+#: ../src/EWS/camel/camel-ews-store.c:3989 ../src/EWS/camel/camel-ews-store.c:4026 ../src/Microsoft365/camel/camel-m365-store.c:2036 ../src/Microsoft365/camel/camel-m365-store.c:2077
+msgid "Unsetting the “Out of Office” status"
+msgstr "“İş yerində deyil” vəziyyəti götürülür"
+
+#: ../src/EWS/camel/camel-ews-store.h:39
+msgid "Foreign Folders"
+msgstr "Başqalarının qovluqları"
+
+#: ../src/EWS/camel/camel-ews-store.h:41
+msgid "Public Folders"
+msgstr "Açıq qovluqlar"
+
+#: ../src/EWS/camel/camel-ews-transport.c:295
+#, c-format
+msgid "Exchange mail delivery via %s"
+msgstr "%s vasitəsilə Exchange poçtunun göndərilməsi"
+
+#: ../src/EWS/camel/camel-ews-transport.c:344 ../src/Microsoft365/camel/camel-m365-transport.c:282
+msgid "Cannot send message with no From address"
+msgstr "From ünvanı olmayan mesajı göndərmək olmur"
+
+#: ../src/EWS/camel/camel-ews-transport.c:350
+msgid "Exchange server cannot send message with multiple From addresses"
+msgstr "Exchange serveri bir neçə From ünvanı olan mesajı göndərə bilmir"
+
+#: ../src/EWS/camel/camel-ews-transport.c:360 ../src/Microsoft365/camel/camel-m365-transport.c:297
+msgid "Failed to read From address"
+msgstr "From ünvanını oxumaq mümkün olmadı"
+
+#: ../src/EWS/camel/camel-ews-transport.c:370 ../src/Microsoft365/camel/camel-m365-transport.c:307
+#, c-format
+msgid "Service not connected"
+msgstr "Xidmətə qoşulmayıb"
+
+#: ../src/EWS/common/camel-sasl-xoauth2-office365.c:13
+msgid "OAuth2 (Office365)"
+msgstr "OAuth2 (Office365)"
+
+#: ../src/EWS/common/camel-sasl-xoauth2-office365.c:14
+msgid "This option will use an OAuth 2.0 access token to connect to the Office365.com server"
+msgstr "Bu seçim Office365.com serverinə qoşulmaq üçün OAuth 2.0 giriş tokenindən istifadə edəcək"
+
+#: ../src/EWS/common/e-ews-calendar-utils.c:1311
+#, c-format
+msgid "Cannot store this recurrence. Change it to simple single daily, weekly, monthly or yearly recurrence without exceptions and with start date."
+msgstr "Bu təkrarlanmanı saxlamaq olmur. Onu istisnasız və başlanğıc tarixi olan sadə gündəlik, həftəlik, aylıq və ya illik təkrarlanma ilə əvəz edin."
+
+#: ../src/EWS/common/e-ews-camel-common.c:386
+#, c-format
+msgid "CreateItem call failed to return ID for new message"
+msgstr "CreateItem çağırışı yeni mesaj üçün identifikator qaytarmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:349
+#, c-format
+msgid "No response: %s"
+msgstr "Cavab yoxdur: %s"
+
+#: ../src/EWS/common/e-ews-connection.c:520
+#, c-format
+msgid "Exchange server is busy, waiting to retry (%d:%02d minute)"
+msgid_plural "Exchange server is busy, waiting to retry (%d:%02d minutes)"
+msgstr[0] "Exchange serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d:%02d dəqiqə)"
+msgstr[1] "Exchange serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d:%02d dəqiqə)"
+
+#: ../src/EWS/common/e-ews-connection.c:526
+#, c-format
+msgid "Exchange server is busy, waiting to retry (%d second)"
+msgid_plural "Exchange server is busy, waiting to retry (%d seconds)"
+msgstr[0] "Exchange serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d saniyə)"
+msgstr[1] "Exchange serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d saniyə)"
+
+#: ../src/EWS/common/e-ews-connection.c:696
+msgid "Authentication failed"
+msgstr "Kimlik doğrulaması uğursuz oldu"
+
+#: ../src/EWS/common/e-ews-connection.c:2561
+msgid "Failed to parse autodiscover response XML"
+msgstr "Avtomatik aşkarlama cavabının XML-ini təhlil etmək mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:2567
+msgid "Failed to find <Autodiscover> element"
+msgstr "<Autodiscover> elementini tapmaq mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:2577
+msgid "Failed to find <Response> element"
+msgstr "<Response> elementini tapmaq mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:2587
+msgid "Failed to find <Account> element"
+msgstr "<Account> elementini tapmaq mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:2632
+msgid "Failed to find <ASUrl> in autodiscover response"
+msgstr "Avtomatik aşkarlama cavabında <ASUrl> tapmaq mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:2708
+msgid "URL cannot be NULL"
+msgstr "URL NULL ola bilməz"
+
+#: ../src/EWS/common/e-ews-connection.c:3133
+msgid "Email address is missing a domain part"
+msgstr "E-poçt ünvanında domen hissəsi çatışmır"
+
+#: ../src/EWS/common/e-ews-connection.c:3342
+msgid "Failed to parse oab XML"
+msgstr "oab XML-ini təhlil etmək mümkün olmadı"
+
+#: ../src/EWS/common/e-ews-connection.c:3380
+msgid "Failed to find <OAB> element\n"
+msgstr "<OAB> elementini tapmaq mümkün olmadı\n"
+
+#: ../src/EWS/common/e-ews-connection.c:6705
+msgctxt "FreeBusyType"
+msgid "Working elsewhere"
+msgstr "Başqa yerdə işləyir"
+
+#: ../src/EWS/common/e-ews-connection.c:8985
+msgid "Requires at least Microsoft Exchange 2010 SP1 server"
+msgstr "Ən azı Microsoft Exchange 2010 SP1 serveri tələb olunur"
+
+#: ../src/EWS/common/e-ews-connection.c:9086
+msgid "Requires at least Microsoft Exchange 2013 server"
+msgstr "Ən azı Microsoft Exchange 2013 serveri tələb olunur"
+
+#: ../src/EWS/common/e-ews-connection.c:9239
+msgid "Requires at least Microsoft Exchange 2010 server"
+msgstr "Ən azı Microsoft Exchange 2010 serveri tələb olunur"
+
+#: ../src/EWS/common/e-ews-connection.c:9379
+msgid "Requires at least Microsoft Exchange 2007 SP1 server"
+msgstr "Ən azı Microsoft Exchange 2007 SP1 serveri tələb olunur"
+
+#: ../src/EWS/common/e-ews-connection-utils.c:205
+#, c-format
+msgid "Password expired. Change password at “%s”."
+msgstr "Şifrənin vaxtı bitib. Şifrəni “%s” ünvanında dəyişin."
+
+#: ../src/EWS/common/e-ews-connection-utils.c:208
+msgid "Password expired."
+msgstr "Şifrənin vaxtı bitib."
+
+#: ../src/EWS/common/e-ews-folder.c:785
+msgid "Cannot add folder, unsupported folder type"
+msgstr "Qovluğu əlavə etmək olmur, qovluq növü dəstəklənmir"
+
+#: ../src/EWS/common/e-ews-folder.c:790
+msgid "Cannot add folder, master source not found"
+msgstr "Qovluğu əlavə etmək olmur, ana mənbə tapılmadı"
+
+#: ../src/EWS/common/e-ews-folder.c:830 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:85
+#, c-format
+msgid "Cannot add folder, folder already exists as “%s”"
+msgstr "Qovluğu əlavə etmək olmur, qovluq artıq “%s” kimi mövcuddur"
+
+#. Translators: This is a user-visible string, display name of an OAuth2 service.
+#: ../src/EWS/common/e-oauth2-service-office365.c:163
+msgctxt "OAuth2Service"
+msgid "Office365"
+msgstr "Office365"
+
+#: ../src/EWS/common/e-oauth2-service-office365.c:486
+#, c-format
+msgid "Failed to acquire PRT SSO cookie: %s"
+msgstr "PRT SSO kukisini almaq mümkün olmadı: %s"
+
+#: ../src/EWS/evolution/e-book-config-ews.c:87
+msgid "Use only _primary contact email address"
+msgstr "_Yalnız əlaqənin əsas e-poçt ünvanından istifadə et"
+
+#: ../src/EWS/evolution/e-book-config-ews.c:88
+msgid "When checked, the contacts looked up in the online Global Address List will contain only the primary email address"
+msgstr "İşarələndikdə onlayn qlobal ünvan siyahısında axtarılan əlaqələrdə yalnız əsas e-poçt ünvanı olacaq"
+
+#: ../src/EWS/evolution/e-book-config-ews.c:100
+msgid "_Fetch contact photos"
+msgstr "Əlaqələrin şəkillərini _al"
+
+#: ../src/EWS/evolution/e-book-config-ews.c:101
+msgid "Tries to look up for user photo"
+msgstr "İstifadəçinin şəklini axtarmağa çalışır"
+
+#: ../src/EWS/evolution/e-cal-config-ews.c:72
+msgid "Show events in time before and after today, in weeks"
+msgstr "Hadisələri bu gündən əvvəl və sonrakı bu qədər həftə üçün göstər"
+
+#: ../src/EWS/evolution/e-cal-config-ews.c:75
+msgid "_Before:"
+msgstr "_Əvvəl:"
+
+#: ../src/EWS/evolution/e-cal-config-ews.c:94
+msgid "_After:"
+msgstr "_Sonra:"
+
+#: ../src/EWS/evolution/e-ews-comp-editor-extension.c:246 ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:209
+msgid "Online Meeting"
+msgstr "Onlayn iclas"
+
+#: ../src/EWS/evolution/e-ews-comp-editor-extension.c:248 ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:211
+msgid "Create the meeting as an online meeting in the main user calendar"
+msgstr "İclası əsas istifadəçi təqvimində onlayn iclas kimi yarat"
+
+#: ../src/EWS/evolution/e-ews-config-lookup.c:181
+msgid "Exchange Web Services autodiscovery"
+msgstr "Exchange Web Services avtomatik aşkarlanması"
+
+#: ../src/EWS/evolution/e-ews-config-lookup.c:206
+#, c-format
+msgid "User: %s"
+msgstr "İstifadəçi: %s"
+
+#: ../src/EWS/evolution/e-ews-config-lookup.c:211
+#, c-format
+msgid "Host URL: %s"
+msgstr "Host URL-i: %s"
+
+#: ../src/EWS/evolution/e-ews-config-lookup.c:215
+#, c-format
+msgid "OAB URL: %s"
+msgstr "OAB URL-i: %s"
+
+#: ../src/EWS/evolution/e-ews-config-lookup.c:312
+#, c-format
+msgid "Requires password to continue."
+msgstr "Davam etmək üçün şifrə tələb olunur."
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:558 ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:87
+msgid "Folder"
+msgstr "Qovluq"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:568
+msgid "Size"
+msgstr "Ölçü"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:606 ../src/EWS/evolution/e-ews-config-utils.c:611
+msgid "Unable to retrieve folder size information"
+msgstr "Qovluq ölçüsü məlumatını almaq olmur"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:740
+msgid "Folder Sizes"
+msgstr "Qovluqların ölçüləri"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:743
+msgid "_Close"
+msgstr "_Bağla"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:757
+msgid "Fetching folder list…"
+msgstr "Qovluq siyahısı alınır…"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:822 ../src/EWS/evolution/e-ews-config-utils.c:831 ../src/EWS/evolution/e-ews-config-utils.c:840 ../src/EWS/evolution/e-ews-config-utils.c:849 ../src/EWS/evolution/e-ews-config-utils.c:858 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:657
+msgid "Subscribe to folder of other EWS user…"
+msgstr "Başqa EWS istifadəçisinin qovluğuna abunə ol…"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1051
+#, c-format
+msgid "Cannot edit permissions of folder “%s”, choose other folder."
+msgstr "“%s” qovluğunun icazələrini redaktə etmək olmur, başqa qovluq seçin."
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1132
+msgid "Folder Sizes…"
+msgstr "Qovluqların ölçüləri…"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1139
+msgid "Subscribe to folder of other user…"
+msgstr "Başqa istifadəçinin qovluğuna abunə ol…"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1148 ../src/EWS/evolution/e-ews-config-utils.c:1501 ../src/EWS/evolution/e-ews-config-utils.c:1532 ../src/EWS/evolution/e-ews-config-utils.c:1563 ../src/EWS/evolution/e-ews-config-utils.c:1594 ../src/Microsoft365/evolution/e-m365-config-ui-extension.c:187
+msgid "Permissions…"
+msgstr "İcazələr…"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1150
+msgid "Edit EWS folder permissions"
+msgstr "EWS qovluğunun icazələrini redaktə et"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1503
+msgid "Edit EWS calendar permissions"
+msgstr "EWS təqviminin icazələrini redaktə et"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1534
+msgid "Edit EWS tasks permissions"
+msgstr "EWS tapşırıqlarının icazələrini redaktə et"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1565
+msgid "Edit EWS memos permissions"
+msgstr "EWS qeydlərinin icazələrini redaktə et"
+
+#: ../src/EWS/evolution/e-ews-config-utils.c:1596
+msgid "Edit EWS contacts permissions"
+msgstr "EWS əlaqələrinin icazələrini redaktə et"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:67 ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:388
+msgctxt "PermissionsLevel"
+msgid "None"
+msgstr "Heç biri"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:68
+msgctxt "PermissionsLevel"
+msgid "Owner"
+msgstr "Sahib"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:78
+msgctxt "PermissionsLevel"
+msgid "Publishing Editor"
+msgstr "Nəşr edən redaktor"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:87
+msgctxt "PermissionsLevel"
+msgid "Editor"
+msgstr "Redaktor"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:95
+msgctxt "PermissionsLevel"
+msgid "Publishing Author"
+msgstr "Nəşr edən müəllif"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:102
+msgctxt "PermissionsLevel"
+msgid "Author"
+msgstr "Müəllif"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:108
+msgctxt "PermissionsLevel"
+msgid "Nonediting Author"
+msgstr "Redaktə etməyən müəllif"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:113
+msgctxt "PermissionsLevel"
+msgid "Reviewer"
+msgstr "Nəzərdən keçirən"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:116
+msgctxt "PermissionsLevel"
+msgid "Contributor"
+msgstr "Töhfəçi"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:119
+msgctxt "PermissionsLevel"
+msgid "Free/Busy time"
+msgstr "Boş/məşğul vaxt"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:121
+msgctxt "PermissionsLevel"
+msgid "Free/Busy time, subject, location"
+msgstr "Boş/məşğul vaxt, mövzu, yer"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:123 ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:411
+msgctxt "PermissionsLevel"
+msgid "Custom"
+msgstr "Fərdi"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:247
+msgid "Writing folder permissions, please wait…"
+msgstr "Qovluğun icazələri yazılır, gözləyin…"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:761
+msgctxt "User"
+msgid "Anonymous"
+msgstr "Anonim"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:764
+msgctxt "User"
+msgid "Default"
+msgstr "Standart"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:770
+msgctxt "User"
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:853 ../src/EWS/evolution/e-ews-search-user.c:424 ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:967
+msgid "Name"
+msgstr "Ad"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:859
+msgid "Permission level"
+msgstr "İcazə səviyyəsi"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:911
+msgid "Edit EWS folder permissions…"
+msgstr "EWS qovluğunun icazələrini redaktə et…"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:936 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:678
+msgid "Account:"
+msgstr "Hesab:"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:964
+msgid "Folder name:"
+msgstr "Qovluğun adı:"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:988
+msgid "Folder ID:"
+msgstr "Qovluğun ID-si:"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1053
+msgid "Permissions"
+msgstr "İcazələr"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1075
+msgid "Permi_ssion level:"
+msgstr "İ_cazə səviyyəsi:"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1109
+msgctxt "Permissions"
+msgid "Read"
+msgstr "Oxuma"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1121 ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1188
+msgctxt "Permissions"
+msgid "None"
+msgstr "Heç biri"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1127
+msgctxt "Permissions"
+msgid "Free/Busy time"
+msgstr "Boş/məşğul vaxt"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1132
+msgctxt "Permissions"
+msgid "Free/Busy time, subject, location"
+msgstr "Boş/məşğul vaxt, mövzu, yer"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1138
+msgctxt "Permissions"
+msgid "Full Details"
+msgstr "Tam təfərrüatlar"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1144
+msgctxt "Permissions"
+msgid "Write"
+msgstr "Yazma"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1156
+msgctxt "Permissions"
+msgid "Create items"
+msgstr "Element yaratma"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1160
+msgctxt "Permissions"
+msgid "Create subfolders"
+msgstr "Alt qovluq yaratma"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1164
+msgctxt "Permissions"
+msgid "Edit own"
+msgstr "Özününküləri redaktə"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1168
+msgctxt "Permissions"
+msgid "Edit all"
+msgstr "Hamısını redaktə"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1176
+msgctxt "Permissions"
+msgid "Delete items"
+msgstr "Element silmə"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1193
+msgctxt "Permissions"
+msgid "Own"
+msgstr "Özününkü"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1198
+msgctxt "Permissions"
+msgid "All"
+msgstr "Hamısı"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1204
+msgctxt "Permissions"
+msgid "Other"
+msgstr "Digər"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1216
+msgctxt "Permissions"
+msgid "Folder owner"
+msgstr "Qovluğun sahibi"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1220
+msgctxt "Permissions"
+msgid "Folder contact"
+msgstr "Qovluğun əlaqəsi"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1224
+msgctxt "Permissions"
+msgid "Folder visible"
+msgstr "Qovluq görünür"
+
+#: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1297
+msgid "Reading folder permissions, please wait…"
+msgstr "Qovluğun icazələri oxunur, gözləyin…"
+
+#: ../src/EWS/evolution/e-ews-ooo-notificator.c:149 ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:136
+msgid "Unset on Server"
+msgstr "Serverdə götür"
+
+#: ../src/EWS/evolution/e-ews-ooo-notificator.c:150 ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:137
+msgid "Unset the “Out of Office” status"
+msgstr "“İş yerində deyil” vəziyyətini götür"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:197
+#, c-format
+msgid "No users found, only one contact"
+msgid_plural "No users found, only %d contacts"
+msgstr[0] "İstifadəçi tapılmadı, yalnız bir əlaqə var"
+msgstr[1] "İstifadəçi tapılmadı, yalnız %d əlaqə var"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:202
+msgid "No users found"
+msgstr "İstifadəçi tapılmadı"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:206
+#, c-format
+msgid "Found one user"
+msgid_plural "Found %d users"
+msgstr[0] "Bir istifadəçi tapıldı"
+msgstr[1] "%d istifadəçi tapıldı"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:212
+#, c-format
+msgid "Found more than 100 users, but showing only first %d"
+msgid_plural "Found more than 100 users, but showing only first %d"
+msgstr[0] "100-dən çox istifadəçi tapıldı, ancaq yalnız ilk %d göstərilir"
+msgstr[1] "100-dən çox istifadəçi tapıldı, ancaq yalnız ilk %d göstərilir"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:346 ../src/EWS/evolution/e-ews-search-user.c:533
+msgid "Search for a user"
+msgstr "İstifadəçi axtar"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:355
+msgid "Searching…"
+msgstr "Axtarılır…"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:430
+msgid "E-mail"
+msgstr "E-poçt"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:467
+msgid "Choose EWS user…"
+msgstr "EWS istifadəçisini seç…"
+
+#: ../src/EWS/evolution/e-ews-search-user.c:490
+msgid "_Search:"
+msgstr "_Axtar:"
+
+#. Translators: The '%s' is replaced with user name, to whom the foreign mailbox belongs.
+#. * Example result: "Mailbox — John Smith"
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:95
+#, c-format
+msgctxt "ForeignFolder"
+msgid "Mailbox — %s"
+msgstr "Poçt qutusu — %s"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:263
+msgid "Cannot test foreign folder availability when the account is offline"
+msgstr "Hesab oflayn olduqda başqasının qovluğunun əlçatanlığını yoxlamaq olmur"
+
+#. Translators: This is used as a calendar name; it constructs "User Name - Availability" string shown in UI
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:325
+msgid "Availability"
+msgstr "Əlçatanlıq"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:343 ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:95
+#, c-format
+msgid "Folder “%s” not found. Either it does not exist or you do not have permission to access it."
+msgstr "“%s” qovluğu tapılmadı. O, mövcud deyil və ya ona giriş icazəniz yoxdur."
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:362 ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:79
+msgid "Cannot add folder, cannot determine folder’s type"
+msgstr "Qovluğu əlavə etmək olmur, qovluğun növünü müəyyən etmək olmur"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:476 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:759
+msgid "Contacts"
+msgstr "Əlaqələr"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:478 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:760
+msgid "Calendar"
+msgstr "Təqvim"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:480 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:761
+msgid "Free/Busy as Calendar"
+msgstr "Boş/məşğul vaxt təqvim kimi"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:482 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:762
+msgid "Memos"
+msgstr "Qeydlər"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:484 ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:763
+msgid "Tasks"
+msgstr "Tapşırıqlar"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:501
+#, c-format
+msgid "Testing availability of folder “%s” of user “%s”, please wait…"
+msgstr "“%2$s” istifadəçisinin “%1$s” qovluğunun əlçatanlığı yoxlanılır, gözləyin…"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:540
+msgid "Cannot search for user when the account is offline"
+msgstr "Hesab oflayn olduqda istifadəçi axtarmaq olmur"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:703
+msgid "User"
+msgstr "İstifadəçi"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:710
+msgid "_User:"
+msgstr "İ_stifadəçi:"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:725
+msgid "C_hoose…"
+msgstr "_Seç…"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:741
+msgid "_Folder name:"
+msgstr "_Qovluğun adı:"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:772
+msgid "Include _subfolders"
+msgstr "_Alt qovluqları daxil et"
+
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:863
+#, c-format
+msgid "User name “%s” is ambiguous, specify it more precisely, please"
+msgstr "“%s” istifadəçi adı birmənalı deyil, onu daha dəqiq göstərin"
+
+#. Translators: This is used to name foreign folder.
+#. * The first '%s' is replaced with user name to whom the folder belongs,
+#. * the second '%s' is replaced with folder name.
+#. * Example result: "John Smith — Calendar"
+#: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:943
+#, c-format
+msgctxt "ForeignFolder"
+msgid "%s — %s"
+msgstr "%s — %s"
+
+#: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:260
+msgid "Querying Autodiscover service"
+msgstr "Avtomatik aşkarlama xidməti sorğulanır"
+
+#: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:353
+msgid "Fetch _URL"
+msgstr "_URL-i al"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:193 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:112
+msgid "Configuration"
+msgstr "Konfiqurasiya"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:211 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:130
+msgid "User_name:"
+msgstr "İ_stifadəçi adı:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:225
+msgid "_Host URL:"
+msgstr "_Hostun URL-i:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:244
+msgid "OAB U_RL:"
+msgstr "OAB U_RL-i:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:258 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:144
+msgid "Open _Mailbox of other user"
+msgstr "Başqa istifadəçinin poçt _qutusunu aç"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:302
+msgid "S_earch…"
+msgstr "_Axtar…"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:313 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:188
+msgid "Authentication"
+msgstr "Kimlik doğrulaması"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:337
+msgid "Use _protocol version 2.0 (for school and organization accounts)"
+msgstr "_Protokolun 2.0 versiyasından istifadə et (məktəb və təşkilat hesabları üçün)"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:344
+msgid "_Override Office365 OAuth2 settings"
+msgstr "Office365 OAuth2 tənzimləmələrini ə_vəz et"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:348 ../src/EWS/evolution/e-mail-config-ews-backend.c:426 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:213 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:291
+msgid "Help…"
+msgstr "Kömək…"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:355 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:220
+msgid "Application I_D:"
+msgstr "Tətbiqin I_D-si:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:378 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:243
+msgid "There is not set any default application ID"
+msgstr "Standart tətbiq ID-si təyin edilməyib"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:379 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:244
+#, c-format
+msgid "Default application ID is “%s”"
+msgstr "Standart tətbiq ID-si: “%s”"
+
+#. Translators: 'Tenant ID' here means a term used by Microsoft to identify a company or organization in an Office 365 world.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#. Translators: 'Tenant ID' here means a term used by Microsoft to identify a company or organization in a Microsoft 365 world.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:383 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:248
+msgid "_Tenant ID:"
+msgstr "_Tenant ID-si:"
+
+#. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in an Office 365 world. Same for 'common', it's a default URL path.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:408
+msgid "Default tenant ID is “common“"
+msgstr "Standart tenant ID-si: “common“"
+
+#. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in an Office 365 world.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:411
+#, c-format
+msgid "Default tenant ID is “%s”"
+msgstr "Standart tenant ID-si: “%s”"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:416 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:281
+msgid "_Advanced Settings"
+msgstr "Əlavə _tənzimləmələr"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:434 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:299
+msgid "_Endpoint host:"
+msgstr "_Son nöqtə hostu:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:457 ../src/EWS/evolution/e-mail-config-ews-backend.c:460 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:322 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:325
+#, c-format
+msgid "Default endpoint host is “%s”"
+msgstr "Standart son nöqtə hostu: “%s”"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:463
+msgid "Red_irect URI:"
+msgstr "_Yönləndirmə URI-si:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:486 ../src/EWS/evolution/e-mail-config-ews-backend.c:489 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:351 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:354
+#, c-format
+msgid "Default redirect URI is “%s”"
+msgstr "Standart yönləndirmə URI-si: “%s”"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:492
+msgid "Re_source URI:"
+msgstr "_Resurs URI-si:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:515
+#, c-format
+msgid "Default resource URI is derived from the Host URL, or it can eventually fall back to “%s”."
+msgstr "Standart resurs URI-si host URL-indən alınır və ya sonda “%s” istifadə olunur."
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:771
+msgid "Host URL is not valid"
+msgstr "Host URL-i etibarlı deyil"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:775
+msgid "Host URL cannot be empty"
+msgstr "Host URL-i boş ola bilməz"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:786
+msgid "OAB URL is not valid"
+msgstr "OAB URL-i etibarlı deyil"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:796 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:516
+msgid "User name cannot be empty"
+msgstr "İstifadəçi adı boş ola bilməz"
+
+#: ../src/EWS/evolution/e-mail-config-ews-backend.c:810 ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:535
+msgid "Application ID cannot be empty"
+msgstr "Tətbiqin ID-si boş ola bilməz"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:389
+msgctxt "PermissionsLevel"
+msgid "Reviewer (can read items)"
+msgstr "Nəzərdən keçirən (elementləri oxuya bilər)"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:390
+msgctxt "PermissionsLevel"
+msgid "Author (can read and create items)"
+msgstr "Müəllif (elementləri oxuya və yarada bilər)"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:391
+msgctxt "PermissionsLevel"
+msgid "Editor (can read, create and modify items)"
+msgstr "Redaktor (elementləri oxuya, yarada və dəyişə bilər)"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:496
+msgid "Delegate permissions"
+msgstr "Nümayəndənin icazələri"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:514
+msgid "C_alendar"
+msgstr "_Təqvim"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:517
+msgid "_Delegate receives copies of meeting-related messages sent to me"
+msgstr "Mənə göndərilən iclas mesajlarının surətini _nümayəndə də alsın"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:522
+msgid "_Tasks"
+msgstr "_Tapşırıqlar"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:525
+msgid "_Inbox"
+msgstr "_Gələnlər"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:528
+msgid "C_ontacts"
+msgstr "Ə_laqələr"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:531
+msgid "_Notes"
+msgstr "_Qeydlər"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:534
+msgid "_Journal"
+msgstr "_Jurnal"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:537
+#, c-format
+msgid "Delegate “%s” has the following permissions"
+msgstr "“%s” nümayəndəsinin icazələri belədir"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:555
+msgid "Delegate can see my _private items"
+msgstr "Nümayəndə _şəxsi elementlərimi görə bilər"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:877
+msgid "Retrieving current user permissions, please wait…"
+msgstr "Cari istifadəçi icazələri alınır, gözləyin…"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1000 ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1547
+msgid "Delegates"
+msgstr "Nümayəndələr"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1024
+msgid "Delegates can send items on your behalf, including creating and responding to meeting requests. If you want to grant folder permissions without giving send-on-behalf-of permissions, close this dialog box, right-click the folder, click Permissions and change the options there."
+msgstr "Nümayəndələr sizin adınızdan element göndərə, o cümlədən iclas sorğuları yarada və cavablandıra bilər. Sizin adınızdan göndərmə icazəsi vermədən qovluq icazələri vermək istəyirsinizsə, bu dialoq pəncərəsini bağlayın, qovluğu sağ klikləyin, İcazələr seçin və seçimləri orada dəyişin."
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1075
+msgid "Deliver meeting requests addressed to me and responses to meeting requests where I am the organizer to:"
+msgstr "Mənə göndərilən iclas sorğuları və təşkilatçısı olduğum iclas sorğularının cavabları bunlara çatdırılsın:"
+
+#. new-line break, because GtkRadioButton doesn't allow wrapping of the inner label
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1086
+msgid ""
+"My delegates only, but _send a copy of meeting requests\n"
+"and responses to me (recommended)"
+msgstr ""
+"Yalnız nümayəndələrimə, ancaq iclas sorğularının və cavabların\n"
+"surəti _mənə də göndərilsin (tövsiyə olunur)"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1093
+msgid "My d_elegates only"
+msgstr "Yalnız _nümayəndələrimə"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1100
+msgid "My delegates a_nd me"
+msgstr "Nümayəndələrimə _və mənə"
+
+#: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1619
+msgid "Retrieving “Delegates” settings"
+msgstr "“Nümayəndələr” tənzimləmələri alınır"
+
+#: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:216 ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:330
+msgid "EWS Settings"
+msgstr "EWS tənzimləmələri"
+
+#: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:223
+msgid "Folder _Sizes"
+msgstr "Qovluqların ö_lçüləri"
+
+#: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:234
+msgid "View the size of all Exchange folders"
+msgstr "Bütün Exchange qovluqlarının ölçüsünə bax"
+
+#: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:245
+msgid "_Reset Synchronization Tags"
+msgstr "Eyniləşdirmə teqlərini _sıfırla"
+
+#: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:256
+msgid "Folders can sometimes get out of synchronization, for example after a long time not being connected to the server. By resetting the synchronization tags the folders are updated completely. This does not cause download of any already locally stored messages. The change will take effect the next time the folders are refreshed."
+msgstr "Bəzən qovluqların eyniləşdirilməsi pozula bilər, məsələn, serverə uzun müddət qoşulmadıqdan sonra. Eyniləşdirmə teqləri sıfırlandıqda qovluqlar tamamilə yenilənir. Bu, artıq yerli saxlanılmış mesajların endirilməsinə səbəb olmur. Dəyişiklik qovluqlar növbəti dəfə yeniləndikdə qüvvəyə minəcək."
+
+#: ../src/EWS/evolution/e-mail-config-ews-gal.c:203
+msgid "Locating offline address books"
+msgstr "Oflayn ünvan kitabçaları axtarılır"
+
+#: ../src/EWS/evolution/e-mail-config-ews-gal.c:255 ../src/EWS/registry/e-ews-backend.c:504
+msgid "Global Address List"
+msgstr "Qlobal ünvan siyahısı"
+
+#: ../src/EWS/evolution/e-mail-config-ews-gal.c:282
+msgid "Cache o_ffline address book"
+msgstr "_Oflayn ünvan kitabçasını keşlə"
+
+#: ../src/EWS/evolution/e-mail-config-ews-gal.c:308
+msgid "Select ad_dress list:"
+msgstr "Ü_nvan siyahısını seçin:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-gal.c:332
+msgid "Fetch List"
+msgstr "Siyahını al"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:368 ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:903 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:413 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:833
+msgid "Out of Office"
+msgstr "İş yerində deyil"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:384 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:429
+msgid "The messages specified below will be automatically sent to each internal and external person who sends a mail to you."
+msgstr "Aşağıdakı mesajlar sizə poçt göndərən hər daxili və xarici şəxsə avtomatik göndəriləcək."
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:394 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:439
+msgid "Do _not send Out of Office replies"
+msgstr "“İş yerində deyil” cavabları gö_ndərmə"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:402 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:447
+msgid "_Send Out of Office replies"
+msgstr "“İş yerində deyil” cavabları _göndər"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:410 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:455
+msgid "Send Out of Office replies only _during this time period:"
+msgstr "“İş yerində deyil” cavablarını yalnız _bu müddət ərzində göndər:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:430 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:475
+msgid "_From:"
+msgstr "_Başlanğıc:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:455 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:500
+msgid "_To:"
+msgstr "_Son:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:480 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:525
+msgid "I_nternal:"
+msgstr "_Daxili:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:489 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:534
+msgid "Message to be sent within the organization"
+msgstr "Təşkilat daxilində göndəriləcək mesaj"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:517 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:562
+msgid "E_xternal:"
+msgstr "_Xarici:"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:525 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:570
+msgid "Message to be sent outside the organization"
+msgstr "Təşkilatdan kənara göndəriləcək mesaj"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:535 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:578
+msgid "Do not reply to senders outside the organization"
+msgstr "Təşkilatdan kənar göndərənlərə cavab vermə"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:538 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:581
+msgid "Reply only to known senders outside the organization"
+msgstr "Yalnız təşkilatdan kənar tanış göndərənlərə cavab ver"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:541 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:584
+msgid "Reply to any sender outside the organization"
+msgstr "Təşkilatdan kənar istənilən göndərənə cavab ver"
+
+#: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:975 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:901
+msgid "Retrieving “Out of Office” settings"
+msgstr "“İş yerində deyil” tənzimləmələri alınır"
+
+#. Translators: the first %s is replaced with a user name, the second %s is replaced with an email address of that user
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:109
+#, c-format
+msgid "%s (%s) has invited you to view his or her Microsoft Exchange calendar."
+msgstr "%s (%s) sizi Microsoft Exchange təqviminə baxmağa dəvət edib."
+
+#. Translators: the first %s is replaced with a user name, the second %s is replaced with an email address of that user
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:112
+#, c-format
+msgid "%s (%s) has invited you to view his or her Microsoft Exchange folder."
+msgstr "%s (%s) sizi Microsoft Exchange qovluğuna baxmağa dəvət edib."
+
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:122
+msgid "Click the Subscribe button to add it to Evolution."
+msgstr "Onu Evolution-a əlavə etmək üçün “Abunə ol” düyməsini klikləyin."
+
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:124
+msgid "Subscribe"
+msgstr "Abunə ol"
+
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:133
+msgid "Failed to extract sharing information from provided data."
+msgstr "Təqdim edilən verilənlərdən paylaşma məlumatını çıxarmaq mümkün olmadı."
+
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:202
+msgid "EWS Sharing Metadata"
+msgstr "EWS paylaşma metaverilənləri"
+
+#: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:203
+msgid "Display part as EWS sharing metadata"
+msgstr "Hissəni EWS paylaşma metaverilənləri kimi göstər"
+
+#: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:159
+msgid "Subscribing EWS folder…"
+msgstr "EWS qovluğuna abunə olunur…"
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:1
+msgid "Autodiscovery query failed."
+msgstr "Avtomatik aşkarlama sorğusu uğursuz oldu."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:2
+msgid "The reported error was “{0}”."
+msgstr "Bildirilən xəta: “{0}”."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:3
+msgid "Failed to locate offline address books."
+msgstr "Oflayn ünvan kitabçalarını tapmaq mümkün olmadı."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:4 ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:765
+msgid "Failed to retrieve “Out of Office” settings."
+msgstr "“İş yerində deyil” tənzimləmələrini almaq mümkün olmadı."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:5
+msgid "Failed to retrieve “Delegates” settings."
+msgstr "“Nümayəndələr” tənzimləmələrini almaq mümkün olmadı."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:6
+msgid "Your Exchange account “{0}” has the status set as “Out of Office”."
+msgstr "“{0}” Exchange hesabınızın vəziyyəti “İş yerində deyil” kimi təyin edilib."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:7
+msgid "Failed to subscribe user folder."
+msgstr "İstifadəçi qovluğuna abunə olmaq mümkün olmadı."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:8
+msgid "Folder had been subscribed."
+msgstr "Qovluğa abunə olundu."
+
+#: ../src/EWS/evolution/module-ews-configuration.error.xml.h:9
+msgid "Folder of user “{0}” had been subscribed successfully."
+msgstr "“{0}” istifadəçisinin qovluğuna uğurla abunə olundu."
+
+#: ../src/EWS/registry/e-ews-backend.c:1044 ../src/Microsoft365/registry/e-m365-backend.c:770
+#, c-format
+msgid "Could not determine a suitable folder class for a new folder named “%s”"
+msgstr "“%s” adlı yeni qovluq üçün uyğun qovluq sinfini müəyyən etmək mümkün olmadı"
+
+#: ../src/EWS/registry/e-ews-backend.c:1132
+#, c-format
+msgid "Data source “%s” does not represent an Exchange Web Services folder"
+msgstr "“%s” verilən mənbəyi Exchange Web Services qovluğunu təmsil etmir"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2238 ../src/Microsoft365/calendar/e-cal-backend-m365.c:400
+msgid "Folder ID is not set"
+msgstr "Qovluğun ID-si təyin edilməyib"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2539
+msgid "Cannot save contact list into a Microsoft 365 address book"
+msgstr "Əlaqə siyahısını Microsoft 365 ünvan kitabçasında saxlamaq olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2551
+msgid "Cannot modify organizational contact"
+msgstr "Təşkilat əlaqəsini dəyişmək olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2553
+msgid "Cannot modify user contact"
+msgstr "İstifadəçi əlaqəsini dəyişmək olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2555
+msgid "Cannot modify recent contact"
+msgstr "Son istifadə olunan əlaqəni dəyişmək olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2666
+msgid "Cannot remove organizational contact"
+msgstr "Təşkilat əlaqəsini silmək olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2668
+msgid "Cannot remove user contact"
+msgstr "İstifadəçi əlaqəsini silmək olmur"
+
+#: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2670
+msgid "Cannot remove recent contact"
+msgstr "Son istifadə olunan əlaqəni silmək olmur"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365.c:936 ../src/Microsoft365/calendar/e-cal-backend-m365.c:1035
+msgid "Cannot store detached instances, because not supported in Microsoft 365"
+msgstr "Ayrılmış nüsxələri saxlamaq olmur, çünki Microsoft 365 bunu dəstəkləmir"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1194
+msgid "Can store only simple events into Microsoft 365 calendar"
+msgstr "Microsoft 365 təqvimində yalnız sadə hadisələri saxlamaq olar"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1207
+msgid "Can store only simple tasks into Microsoft 365 task folder"
+msgstr "Microsoft 365 tapşırıq qovluğunda yalnız sadə tapşırıqları saxlamaq olar"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1258 ../src/Microsoft365/calendar/e-cal-backend-m365.c:1725
+msgid "Cannot create meetings organized by other users in a Microsoft 365 calendar."
+msgstr "Microsoft 365 təqvimində başqa istifadəçilərin təşkil etdiyi iclasları yaratmaq olmur."
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1779
+msgid "Microsoft 365 calendar cannot store more than one recurrence"
+msgstr "Microsoft 365 təqvimi birdən çox təkrarlanmanı saxlaya bilmir"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1787
+msgid "Microsoft 365 calendar cannot store component with RDATE or EXRULE properties"
+msgstr "Microsoft 365 təqvimi RDATE və ya EXRULE xüsusiyyəti olan komponenti saxlaya bilmir"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1927
+#, c-format
+msgid "Unknown recurrence frequency (%d)"
+msgstr "Naməlum təkrarlanma tezliyi (%d)"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2081
+msgid "Microsoft 365 calendar cannot store more than one event reminder"
+msgstr "Microsoft 365 təqvimi hadisənin birdən çox xatırlatmasını saxlaya bilmir"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2114
+msgid "Microsoft 365 event can have only a reminder before event start"
+msgstr "Microsoft 365 hadisəsinin xatırlatması yalnız hadisənin başlanğıcından əvvəl ola bilər"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2127
+msgid "Microsoft 365 task can have only a reminder with absolute time"
+msgstr "Microsoft 365 tapşırığının xatırlatması yalnız mütləq vaxtla ola bilər"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2484
+#, c-format
+msgid "Microsoft 365 task cannot have attachments."
+msgstr "Microsoft 365 tapşırığının qoşması ola bilməz."
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2587
+#, c-format
+msgid "Cannot store attachment with URI “%s”"
+msgstr "URI-si “%s” olan qoşmanı saxlamaq olmur"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2589
+msgid "Failed to read attachment URI"
+msgstr "Qoşmanın URI-sini oxumaq mümkün olmadı"
+
+#: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2603
+msgid "Failed to get inline attachment data"
+msgstr "Daxili qoşmanın verilənlərini almaq mümkün olmadı"
+
+#: ../src/Microsoft365/camel/camel-m365-folder.c:264 ../src/Microsoft365/camel/camel-m365-folder.c:386 ../src/Microsoft365/camel/camel-m365-folder.c:921 ../src/Microsoft365/camel/camel-m365-folder.c:1345 ../src/Microsoft365/camel/camel-m365-folder.c:1500 ../src/Microsoft365/camel/camel-m365-folder.c:1567 ../src/Microsoft365/camel/camel-m365-folder.c:1649
+msgid "Invalid folder state (missing parent store)"
+msgstr "Qovluğun vəziyyəti etibarsızdır (ana anbar çatışmır)"
+
+#: ../src/Microsoft365/camel/camel-m365-folder.c:555
+msgid "Follow-up"
+msgstr "İzləmə"
+
+#: ../src/Microsoft365/camel/camel-m365-folder.c:1946
+#, c-format
+msgid "Folder “%s” doesn't correspond to any known folder"
+msgstr "“%s” qovluğu məlum qovluqların heç birinə uyğun gəlmir"
+
+#: ../src/Microsoft365/camel/camel-m365-provider.c:54
+msgid "Microsoft 365"
+msgstr "Microsoft 365"
+
+#: ../src/Microsoft365/camel/camel-m365-provider.c:55
+msgid "For accessing Microsoft 365 server"
+msgstr "Microsoft 365 serverinə daxil olmaq üçün"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:147 ../src/Microsoft365/camel/camel-m365-transport.c:249
+msgid "Microsoft 365 server"
+msgstr "Microsoft 365 serveri"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:149
+msgid "Mail receive via Microsoft 365"
+msgstr "Microsoft 365 vasitəsilə poçtun alınması"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:204 ../src/Microsoft365/common/e-m365-connection.c:1515
+#, c-format
+msgid "Malformed URI: “%s”"
+msgstr "Yanlış formatlı URI: “%s”"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:611
+msgid "Look up Microsoft 365 categories"
+msgstr "Microsoft 365 kateqoriyalarını axtar"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:620 ../src/Microsoft365/camel/camel-m365-transport.c:175
+msgid "Failed to create connection"
+msgstr "Bağlantını yaratmaq mümkün olmadı"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:785
+#, c-format
+msgid "Parent folder “%s” does not exist"
+msgstr "“%s” ana qovluğu mövcud deyil"
+
+#: ../src/Microsoft365/camel/camel-m365-store.c:1028 ../src/Microsoft365/camel/camel-m365-store.c:1066
+#, c-format
+msgid "Folder “%s” does not exist"
+msgstr "“%s” qovluğu mövcud deyil"
+
+#: ../src/Microsoft365/camel/camel-m365-transport.c:251
+msgid "Mail delivery via Microsoft 365"
+msgstr "Microsoft 365 vasitəsilə poçtun göndərilməsi"
+
+#: ../src/Microsoft365/camel/camel-m365-transport.c:288
+msgid "Microsoft 365 server cannot send message with multiple From addresses"
+msgstr "Microsoft 365 serveri bir neçə From ünvanı olan mesajı göndərə bilmir"
+
+#: ../src/Microsoft365/camel/camel-m365-transport.c:315 ../src/Microsoft365/camel/camel-m365-utils.c:1021
+msgid "Failed to re-encode parts to base64: "
+msgstr "Hissələri base64 ilə yenidən kodlaşdırmaq mümkün olmadı: "
+
+#: ../src/Microsoft365/common/camel-sasl-xoauth2-microsoft365.c:13
+msgid "OAuth2 (Microsoft 365)"
+msgstr "OAuth2 (Microsoft 365)"
+
+#: ../src/Microsoft365/common/camel-sasl-xoauth2-microsoft365.c:14
+msgid "This option will use an OAuth 2.0 access token to connect to the Microsoft 365 server"
+msgstr "Bu seçim Microsoft 365 serverinə qoşulmaq üçün OAuth 2.0 giriş tokenindən istifadə edəcək"
+
+#. Translators: This is a user-visible string, display name of an OAuth2 service.
+#: ../src/Microsoft365/common/e-oauth2-service-microsoft365.c:173
+msgctxt "OAuth2Service"
+msgid "Microsoft365"
+msgstr "Microsoft365"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:47
+#, c-format
+msgid "Server returned URL with unexpected host '%s', expected '%s'"
+msgstr "Server gözlənilməz '%s' hostu olan URL qaytardı, '%s' gözlənilirdi"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:1154
+#, c-format
+msgid "Microsoft 365 server is busy, waiting to retry (%d:%02d minute)"
+msgid_plural "Microsoft 365 server is busy, waiting to retry (%d:%02d minutes)"
+msgstr[0] "Microsoft 365 serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d:%02d dəqiqə)"
+msgstr[1] "Microsoft 365 serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d:%02d dəqiqə)"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:1160
+#, c-format
+msgid "Microsoft 365 server is busy, waiting to retry (%d second)"
+msgid_plural "Microsoft 365 server is busy, waiting to retry (%d seconds)"
+msgstr[0] "Microsoft 365 serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d saniyə)"
+msgstr[1] "Microsoft 365 serveri məşğuldur, yenidən cəhd üçün gözlənilir (%d saniyə)"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:1285 ../src/Microsoft365/common/e-m365-connection.c:1312
+msgid "Invalid data"
+msgstr "Etibarsız verilən"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:1310
+msgid "Operation was cancelled"
+msgstr "Əməliyyatdan imtina edildi"
+
+#: ../src/Microsoft365/common/e-m365-connection.c:2016
+msgid "Failed to parse own Json data"
+msgstr "Öz Json verilənlərini təhlil etmək mümkün olmadı"
+
+#. Translators: the '%s' is replaced with the date/time, which the instance was looked up for
+#: ../src/Microsoft365/common/e-m365-connection.c:5575
+#, c-format
+msgid "Cannot find instance at '%s'"
+msgstr "'%s' yerində nüsxə tapılmır"
+
+#: ../src/Microsoft365/evolution/e-book-config-m365.c:64
+msgid "Maximum contacts to download"
+msgstr "Endiriləcək maksimum əlaqə sayı"
+
+#: ../src/Microsoft365/evolution/e-m365-config-ui-extension.c:189
+msgid "Edit Microsoft 365 calendar permissions"
+msgstr "Microsoft 365 təqviminin icazələrini redaktə et"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:251
+msgid "Not shared"
+msgstr "Paylaşılmayıb"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:252
+msgid "Can view when I’m busy"
+msgstr "Məşğul olduğum vaxtı görə bilər"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:253
+msgid "Can view titles and locations"
+msgstr "Başlıqları və yerləri görə bilər"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:254
+msgid "Can view all details"
+msgstr "Bütün təfərrüatları görə bilər"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:255
+msgid "Can edit"
+msgstr "Redaktə edə bilər"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:256
+msgid "Delegate without private events"
+msgstr "Şəxsi hadisələrsiz nümayəndə"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:257
+msgid "Delegate with private events"
+msgstr "Şəxsi hadisələrlə nümayəndə"
+
+#. Translators: It's for custom permission setting, like some not known what it is precisely
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:259
+msgid "Custom"
+msgstr "Fərdi"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:283
+msgid "Unknown permission"
+msgstr "Naməlum icazə"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:353 ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:418 ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:655 ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:755
+msgid "Cannot create connection object."
+msgstr "Bağlantı obyektini yaratmaq olmur."
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:382
+msgid "Updating permission, please wait…"
+msgstr "İcazə yenilənir, gözləyin…"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:383
+msgid "Failed to update permission: "
+msgstr "İcazəni yeniləmək mümkün olmadı: "
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:474
+msgid "Removing permission, please wait…"
+msgstr "İcazə silinir, gözləyin…"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:475
+msgid "Failed to remove permission: "
+msgstr "İcazəni silmək mümkün olmadı: "
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:575
+msgid "People in the Organization"
+msgstr "Təşkilatdakı şəxslər"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:609
+msgid "Remove permission"
+msgstr "İcazəni sil"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:668
+msgid "No valid email address found."
+msgstr "Etibarlı e-poçt ünvanı tapılmadı."
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:724
+msgid "Saving new permission, please wait…"
+msgstr "Yeni icazə saxlanılır, gözləyin…"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:725
+msgid "Failed to save permission: "
+msgstr "İcazəni saxlamaq mümkün olmadı: "
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:890
+msgid "Edit calendar permissions…"
+msgstr "Təqvimin icazələrini redaktə et…"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:893
+msgid "Cl_ose"
+msgstr "_Bağla"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:942
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:982
+msgid "Calendar:"
+msgstr "Təqvim:"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1016
+msgid "Choose sharing permissions for this calendar. You can add people from within the organization or outside of it. It can be changed any time."
+msgstr "Bu təqvim üçün paylaşma icazələrini seçin. Təşkilatın daxilindən və ya kənarından şəxslər əlavə edə bilərsiniz. Bunu istənilən vaxt dəyişmək olar."
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1055
+msgid "_Share"
+msgstr "_Paylaş"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1091
+msgid "Inside the organization"
+msgstr "Təşkilatın daxilində"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1116
+msgid "Outside the organization"
+msgstr "Təşkilatdan kənarda"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1145
+msgid "Reading calendar permissions, please wait…"
+msgstr "Təqvimin icazələri oxunur, gözləyin…"
+
+#: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1146
+msgid "Failed to read permissions: "
+msgstr "İcazələri oxumaq mümkün olmadı: "
+
+#: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:128
+#, c-format
+msgid "Your Microsoft 365 account “%s” has the status set as “Out of Office”."
+msgstr "“%s” Microsoft 365 hesabınızın vəziyyəti “İş yerində deyil” kimi təyin edilib."
+
+#: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:209
+msgid "_Override Microsoft 365 OAuth2 settings"
+msgstr "Microsoft 365 OAuth2 tənzimləmələrini ə_vəz et"
+
+#. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in a Microsoft 365 world. Same for 'common', it's a default URL path.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:273
+msgid "Default tenant is “common“"
+msgstr "Standart tenant: “common“"
+
+#. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in a Microsoft 365 world.
+#. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
+#: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:276
+#, c-format
+msgid "Default tenant is “%s”"
+msgstr "Standart tenant: “%s”"
+
+#: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:328
+msgid "_Redirect URI:"
+msgstr "_Yönləndirmə URI-si:"
+
+#: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:401
+msgid "The Out of Office settings can be only seen here, use the web interface to change them."
+msgstr "“İş yerində deyil” tənzimləmələrinə burada yalnız baxmaq olar, onları dəyişmək üçün veb interfeysdən istifadə edin."
+
+#: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:761
+#, c-format
+msgid "The reported error was “%s”."
+msgstr "Bildirilən xəta: “%s”."
+
+#: ../src/Microsoft365/registry/e-m365-backend.c:453
+msgid "Organizational Contacts"
+msgstr "Təşkilat əlaqələri"
+
+#: ../src/Microsoft365/registry/e-m365-backend.c:460
+msgid "Organizational Users"
+msgstr "Təşkilat istifadəçiləri"
+
+#: ../src/Microsoft365/registry/e-m365-backend.c:467
+msgid "Recent Contacts"
+msgstr "Son istifadə olunan əlaqələr"
+
+#: ../src/Microsoft365/registry/e-m365-backend.c:861
+#, c-format
+msgid "Data source “%s” does not represent a Microsoft 365 folder"
+msgstr "“%s” verilən mənbəyi Microsoft 365 qovluğunu təmsil etmir"
