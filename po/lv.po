@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: evolution-ews gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/evolution-ews/issues/\n"
 "POT-Creation-Date: 2026-11-27 08:38+0000\n"
-"PO-Revision-Date: 2026-12-28 23:30+0200\n"
+"PO-Revision-Date: 2026-12-28 23:45+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
@@ -102,7 +102,7 @@ msgstr ""
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3298
 msgid "Online meeting can be created only in the main user Calendar."
-msgstr "Tiešsaistes sapulci var izveidot tikai galvenā lietotāja kalendārā."
+msgstr "Tiešsaistes sanāksmi var izveidot tikai galvenā lietotāja kalendārā."
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3960
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1712
@@ -731,12 +731,12 @@ msgstr "Pē_c:"
 #: ../src/EWS/evolution/e-ews-comp-editor-extension.c:246
 #: ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:209
 msgid "Online Meeting"
-msgstr "Tiešsaiste sapulce"
+msgstr "Tiešsaistes sanāksme"
 
 #: ../src/EWS/evolution/e-ews-comp-editor-extension.c:248
 #: ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:211
 msgid "Create the meeting as an online meeting in the main user calendar"
-msgstr "Sapulci izveidot kā tiešsaistes sapulci lietotāja galvenajā kalendārā"
+msgstr "Izveidot sanāksmi kā tiešsaistes sanāksmi galvenā lietotāja kalendārā"
 
 #: ../src/EWS/evolution/e-ews-config-lookup.c:181
 msgid "Exchange Web Services autodiscovery"
