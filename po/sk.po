@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: evolution-ews gnome-50\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/evolution-ews/issues/\n"
 "POT-Creation-Date: 2026-05-20 16:50+0000\n"
-"PO-Revision-Date: 2027-01-02 16:16+0100\n"
+"PO-Revision-Date: 2027-01-02 16:31+0100\n"
 "Last-Translator: Peter Mráz <etkinator@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -24,7 +24,7 @@ msgstr ""
 #: ../src/EWS/evolution/e-ews-config-lookup.c:221
 #: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:118
 msgid "Exchange Web Services"
-msgstr "Služby Exchange cez web"
+msgstr "Exchange Web Services"
 
 #: ../org.gnome.Evolution-ews.metainfo.xml.in.h:2
 #: ../src/EWS/camel/camel-ews-provider.c:67
@@ -51,7 +51,7 @@ msgstr "Nenašiel sa účet používateľa „%s“"
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:2883
 msgid "Fetching contact photos…"
-msgstr "Získavajú sa fotografie kontaktu…"
+msgstr "Získavajú sa fotografie kontaktov…"
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:4068
 msgid "Failed to update GAL:"
@@ -66,7 +66,7 @@ msgstr ""
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:4333
 msgid "Failed to set contact photo:"
-msgstr "Zlyhalo nastavenie fotografie kontaktu:"
+msgstr "Nepodarilo sa nastaviť fotografiu kontaktu:"
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:2087
 msgctxt "FreeBusyType"
@@ -146,13 +146,13 @@ msgstr "Nedá sa spracovať obsah MIME žiadosti o stretnutie."
 #: ../src/EWS/camel/camel-ews-folder.c:706
 #, c-format
 msgid "Unable to create cache file"
-msgstr "Nepodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa vytvoriť súbor vyrovnávacej pamäte"
 
 #: ../src/EWS/camel/camel-ews-folder.c:823
 #: ../src/EWS/camel/camel-ews-folder.c:967
 #, c-format
 msgid "Unable to create cache path “%s”: %s"
-msgstr "Nie je možné vytvoriť cestu vyrovnávacej pamäte „%s“: %s"
+msgstr "Nepodarilo sa vytvoriť cestu k vyrovnávacej pamäti „%s“: %s"
 
 #. Translators: The first %s consists of the source file name,
 #. the second %s of the destination file name and
@@ -165,7 +165,7 @@ msgstr "Súbor vyrovnávacej pamäte správ sa nepodarilo presunúť z „%s“ 
 #: ../src/EWS/camel/camel-ews-folder.c:1823
 #, c-format
 msgid "Could not load summary for %s"
-msgstr "Nepodarilo sa načítať súhrn pre %s"
+msgstr "Nepodarilo sa načítať súhrn pre „%s“"
 
 #: ../src/EWS/camel/camel-ews-folder.c:2333
 #, c-format
@@ -191,7 +191,7 @@ msgstr "Vždy kontrolovať _novú poštu v tomto priečinku"
 #: ../src/EWS/camel/camel-ews-provider.c:26
 #: ../src/Microsoft365/camel/camel-m365-provider.c:20
 msgid "Checking for new mail"
-msgstr "Kontrola novej pošty"
+msgstr "Kontroluje sa nová pošta"
 
 #: ../src/EWS/camel/camel-ews-provider.c:28
 #: ../src/Microsoft365/camel/camel-m365-provider.c:22
@@ -210,7 +210,7 @@ msgstr "Voľby"
 #: ../src/EWS/camel/camel-ews-provider.c:35
 #: ../src/Microsoft365/camel/camel-m365-provider.c:27
 msgid "_Apply filters to new messages in Inbox on this server"
-msgstr "_Aplikovať filtre na nové správy v Doručenej pošte na tomto serveri"
+msgstr "_Použiť filtre na nové správy v priečinku Doručená pošta na tomto serveri"
 
 #: ../src/EWS/camel/camel-ews-provider.c:37
 #: ../src/Microsoft365/camel/camel-m365-provider.c:29
@@ -324,7 +324,7 @@ msgstr "%s_%d"
 #: ../src/Microsoft365/camel/camel-m365-store.c:517
 #: ../src/Microsoft365/camel/camel-m365-store.c:604
 msgid "Checking “Out of Office” settings"
-msgstr "Kontrolujú sa nastavenia „mimo kancelárie“"
+msgstr "Kontrolujú sa nastavenia funkcie „Mimo kancelárie“"
 
 #: ../src/EWS/camel/camel-ews-store.c:1475
 msgid "Look up Exchange server categories"
@@ -378,7 +378,7 @@ msgstr "Priečinok „%s“ sa nedá vytvoriť, pretože už existuje"
 #: ../src/EWS/camel/camel-ews-store.c:2880
 #, c-format
 msgid "Parent folder %s does not exist"
-msgstr "Rodičovský priečinok %s neexistuje"
+msgstr "Nadradený priečinok „%s“ neexistuje"
 
 #: ../src/EWS/camel/camel-ews-store.c:2890
 #, c-format
@@ -417,7 +417,7 @@ msgstr "Priečinok „%s“ sa nedá odstrániť. Je vyhradený pre verejné pri
 #: ../src/EWS/camel/camel-ews-store.c:3310
 #, c-format
 msgid "Folder %s does not exist"
-msgstr "Priečinok %s neexistuje"
+msgstr "Priečinok „%s“ neexistuje"
 
 #: ../src/EWS/camel/camel-ews-store.c:3219
 msgid "Cannot move a foreign folder"
@@ -520,7 +520,7 @@ msgstr "Na dokončenie tejto operácie musíte pracovať v pripojenom režime"
 #: ../src/Microsoft365/camel/camel-m365-store.c:2020
 #: ../src/Microsoft365/camel/camel-m365-store.c:2061
 msgid "Unsetting the “Out of Office” status"
-msgstr "Ruší sa nastavenie stavu „mimo kancelárie“"
+msgstr "Ruší sa stav „Mimo kancelárie“"
 
 #: ../src/EWS/camel/camel-ews-store.h:39
 msgid "Foreign Folders"
@@ -711,7 +711,7 @@ msgstr ""
 
 #: ../src/EWS/evolution/e-book-config-ews.c:100
 msgid "_Fetch contact photos"
-msgstr "Zí_skať fotografie kontaktu"
+msgstr "Zí_skať fotografie kontaktov"
 
 #: ../src/EWS/evolution/e-book-config-ews.c:101
 msgid "Tries to look up for user photo"
@@ -751,7 +751,7 @@ msgstr "Používateľ: %s"
 #: ../src/EWS/evolution/e-ews-config-lookup.c:211
 #, c-format
 msgid "Host URL: %s"
-msgstr "URL _hostiteľa: %s"
+msgstr "Adresa URL hostiteľa: %s"
 
 #: ../src/EWS/evolution/e-ews-config-lookup.c:215
 #, c-format
@@ -761,7 +761,7 @@ msgstr "Adresa URL adresára OAB: %s"
 #: ../src/EWS/evolution/e-ews-config-lookup.c:312
 #, c-format
 msgid "Requires password to continue."
-msgstr "Vyžaduje sa heslo pre pokračovanie."
+msgstr "Na pokračovanie je potrebné heslo."
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:558
 #: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:87
@@ -854,7 +854,7 @@ msgstr "Vlastník"
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:78
 msgctxt "PermissionsLevel"
 msgid "Publishing Editor"
-msgstr "Publikujúci editor"
+msgstr "Editor s právom publikovať"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:87
 msgctxt "PermissionsLevel"
@@ -864,7 +864,7 @@ msgstr "Editor"
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:95
 msgctxt "PermissionsLevel"
 msgid "Publishing Author"
-msgstr "Publikujúci autor"
+msgstr "Autor s právom publikovať"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:102
 msgctxt "PermissionsLevel"
@@ -874,7 +874,7 @@ msgstr "Autor"
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:108
 msgctxt "PermissionsLevel"
 msgid "Nonediting Author"
-msgstr "Neupravujúci autor"
+msgstr "Autor bez práva upravovať"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:113
 msgctxt "PermissionsLevel"
@@ -904,7 +904,7 @@ msgstr "Vlastné"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:247
 msgid "Writing folder permissions, please wait…"
-msgstr "Zapisujú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Zapisujú sa oprávnenia priečinka. Počkajte, prosím…"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:761
 msgctxt "User"
@@ -1044,7 +1044,7 @@ msgstr "Viditeľnosť priečinka"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1297
 msgid "Reading folder permissions, please wait…"
-msgstr "Čítajú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Čítajú sa oprávnenia priečinka. Počkajte, prosím…"
 
 #: ../src/EWS/evolution/e-ews-ooo-notificator.c:149
 #: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:136
@@ -1054,7 +1054,7 @@ msgstr "Zrušiť nastavenie na serveri"
 #: ../src/EWS/evolution/e-ews-ooo-notificator.c:150
 #: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:137
 msgid "Unset the “Out of Office” status"
-msgstr "Zrušiť nastavenie stavu „mimo kancelárie“"
+msgstr "Zrušiť stav „Mimo kancelárie“"
 
 #: ../src/EWS/evolution/e-ews-search-user.c:197
 #, c-format
@@ -1136,7 +1136,7 @@ msgstr ""
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:362
 #: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:79
 msgid "Cannot add folder, cannot determine folder’s type"
-msgstr "Nedá sa pridať priečinok, pretože sa nedá rozpoznať jeho typ"
+msgstr "Priečinok sa nedá pridať, pretože sa nepodarilo určiť jeho typ"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:476
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:759
@@ -1170,7 +1170,7 @@ msgstr "Overuje sa dostupnosť priečinka „%s“ používateľa „%s“. Poč
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:540
 msgid "Cannot search for user when the account is offline"
-msgstr "Nedá sa vyhľadať používateľ, keď je účet odpojený"
+msgstr "Bez pripojenia účtu sa nedá vyhľadať používateľ"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:703
 msgid "User"
@@ -1182,7 +1182,7 @@ msgstr "_Používateľ:"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:725
 msgid "C_hoose…"
-msgstr "Z_voliť…"
+msgstr "_Vybrať…"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:741
 msgid "_Folder name:"
@@ -1214,7 +1214,7 @@ msgstr "Odosiela sa požiadavka službe Autodiscover"
 
 #: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:353
 msgid "Fetch _URL"
-msgstr "Získať _URL"
+msgstr "Získať adresu _URL"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:193
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:112
@@ -1228,7 +1228,7 @@ msgstr "Po_užívateľské meno:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:225
 msgid "_Host URL:"
-msgstr "URL _hostiteľa:"
+msgstr "Adresa URL _hostiteľa:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:244
 msgid "OAB U_RL:"
@@ -1513,7 +1513,7 @@ msgstr "Globálny zoznam adries"
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:282
 msgid "Cache o_ffline address book"
-msgstr "Uložiť adresár kontaktov na prácu o_ffline"
+msgstr "Uložiť adresár kontaktov do _vyrovnávacej pamäte na prácu bez pripojenia"
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:308
 msgid "Select ad_dress list:"
@@ -1536,8 +1536,9 @@ msgid ""
 "The messages specified below will be automatically sent to each internal and "
 "external person who sends a mail to you."
 msgstr ""
-"Správy špecifikované nižšie budú automaticky posielané všetkým interným aj "
-"externým osobám, ktoré pošlú e-mail Vám."
+"Každému, kto vám pošle správu, sa automaticky odošle jedna z "
+"nasledujúcich odpovedí podľa toho, či je z vašej organizácie alebo mimo "
+"nej."
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:394
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:439
@@ -1547,7 +1548,7 @@ msgstr "_Neodosielať automatické odpovede počas neprítomnosti"
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:402
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:447
 msgid "_Send Out of Office replies"
-msgstr "Odo_slať odpovede mimo kancelárie"
+msgstr "Odo_sielať automatické odpovede počas neprítomnosti"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:410
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:455
@@ -1562,27 +1563,27 @@ msgstr "_Od:"
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:455
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:500
 msgid "_To:"
-msgstr "_Komu:"
+msgstr "_Do:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:480
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:525
 msgid "I_nternal:"
-msgstr "_Interný:"
+msgstr "V rámc_i organizácie:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:489
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:534
 msgid "Message to be sent within the organization"
-msgstr "Správa na poslanie v rámci organizácie"
+msgstr "Správa pre odosielateľov v organizácii"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:517
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:562
 msgid "E_xternal:"
-msgstr "E_xterný:"
+msgstr "_Mimo organizácie:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:525
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:570
 msgid "Message to be sent outside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "Správa pre odosielateľov mimo organizácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:535
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:578
@@ -1652,7 +1653,7 @@ msgstr "Požiadavka na automatické zistenie nastavení zlyhala."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:2
 msgid "The reported error was “{0}”."
-msgstr "Ohlásená chyba bola „{0}."
+msgstr "Nahlásená chyba: „{0}“."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:3
 msgid "Failed to locate offline address books."
