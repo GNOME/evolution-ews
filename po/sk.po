@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: evolution-ews gnome-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/evolution-ews/issues/\n"
 "POT-Creation-Date: 2026-11-27 08:38+0000\n"
-"PO-Revision-Date: 2027-01-02 11:54+0100\n"
+"PO-Revision-Date: 2027-01-02 16:16+0100\n"
 "Last-Translator: Peter Mráz <etkinator@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -32,25 +32,22 @@ msgid "For accessing Exchange servers using Web Services"
 msgstr "Na prístup k serverom Exchange pomocou webových služieb"
 
 #: ../src/common/e-ews-common-utils.c:116
-#, fuzzy, c-format
-#| msgid "Refreshing folder “%s”"
+#, c-format
 msgid "Invalid folder URI “%s”"
-msgstr "Obnovuje sa priečinok „%s“"
+msgstr "Neplatný identifikátor URI priečinka „%s“"
 
 #: ../src/common/e-ms-oapxbc-util.c:43
 msgid "Failed to create MS OAPXBC app: "
-msgstr ""
+msgstr "Nepodarilo sa vytvoriť aplikáciu MS OAPXBC: "
 
 #: ../src/common/e-ms-oapxbc-util.c:51
-#, fuzzy
-#| msgid "Failed to set contact photo:"
 msgid "Failed to get accounts: "
-msgstr "Zlyhalo nastavenie fotografie kontaktu:"
+msgstr "Nepodarilo sa získať účty: "
 
 #: ../src/common/e-ms-oapxbc-util.c:78
 #, c-format
 msgid "No account found for user '%s'"
-msgstr ""
+msgstr "Nenašiel sa účet používateľa „%s“"
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:2883
 msgid "Fetching contact photos…"
@@ -58,12 +55,14 @@ msgstr "Získavajú sa fotografie kontaktu…"
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:4068
 msgid "Failed to update GAL:"
-msgstr ""
+msgstr "Nepodarilo sa aktualizovať globálny zoznam adries: "
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:4235
 msgid ""
 "Cannot save contact list, it’s only supported on EWS Server 2010 or later"
 msgstr ""
+"Zoznam kontaktov sa nedá uložiť. Túto funkciu podporuje až server EWS "
+"2010 a novší."
 
 #: ../src/EWS/addressbook/e-book-backend-ews.c:4333
 msgid "Failed to set contact photo:"
@@ -92,7 +91,7 @@ msgstr "Predbežný"
 #: ../src/EWS/calendar/e-cal-backend-ews.c:2690
 #: ../src/EWS/calendar/e-cal-backend-ews.c:2964
 msgid "Cannot determine EWS ItemId"
-msgstr ""
+msgstr "Nedá sa určiť identifikátor položky EWS (ItemId)"
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3261
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3972
@@ -100,52 +99,54 @@ msgid ""
 "Cannot create meetings organized by other users in an Exchange Web Services "
 "calendar."
 msgstr ""
+"V kalendári Exchange Web Services sa nedajú vytvárať stretnutia, ktoré "
+"organizujú iní používatelia."
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3298
 msgid "Online meeting can be created only in the main user Calendar."
-msgstr ""
+msgstr "Online stretnutie sa dá vytvoriť iba v hlavnom kalendári používateľa."
 
 #: ../src/EWS/calendar/e-cal-backend-ews.c:3960
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1712
 #, c-format
 msgid "Cannot find user “%s” between attendees"
-msgstr ""
+msgstr "Používateľ „%s“ sa medzi účastníkmi nenašiel"
 
 #: ../src/EWS/calendar/e-cal-backend-ews-m365.c:39
 msgid ""
 "Cannot connect to the server, repeat the action once you login to the server."
-msgstr ""
+msgstr "Nedá sa pripojiť k serveru. Po prihlásení na server akciu zopakujte."
 
 #. Translators: The '%s' is replaced with a UID of the collection source
 #: ../src/EWS/calendar/e-cal-backend-ews-m365.c:147
 #, c-format
 msgid "Cannot find Microsoft365 helper source for calendar “%s”"
-msgstr ""
+msgstr "Pre kalendár „%s“ sa nenašiel pomocný zdroj Microsoft 365"
 
 #: ../src/EWS/calendar/e-cal-backend-ews-utils.c:2354
 msgid "Invalid occurrence ID"
-msgstr ""
+msgstr "Neplatný identifikátor výskytu"
 
 #: ../src/EWS/camel/camel-ews-folder.c:357
 #, c-format
 msgid "Unable to open mimecontent temporary file!"
-msgstr ""
+msgstr "Nedá sa otvoriť dočasný súbor s obsahom MIME."
 
 #: ../src/EWS/camel/camel-ews-folder.c:365
 #, c-format
 msgid "Unable to generate parser from mimecontent!"
-msgstr ""
+msgstr "Nedá sa vytvoriť analyzátor obsahu MIME."
 
 #: ../src/EWS/camel/camel-ews-folder.c:374
 #, c-format
 msgid "Unable to parse meeting request mimecontent!"
-msgstr ""
+msgstr "Nedá sa spracovať obsah MIME žiadosti o stretnutie."
 
 #: ../src/EWS/camel/camel-ews-folder.c:487
 #: ../src/EWS/camel/camel-ews-folder.c:700
 #, c-format
 msgid "Unable to create cache file"
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa vytvoriť súbor vyrovnávacie pamäte"
 
 #: ../src/EWS/camel/camel-ews-folder.c:817
 #: ../src/EWS/camel/camel-ews-folder.c:961
@@ -159,13 +160,13 @@ msgstr "Nie je možné vytvoriť cestu vyrovnávacej pamäte „%s“: %s"
 #: ../src/EWS/camel/camel-ews-folder.c:975
 #, c-format
 msgid "Failed to move message cache file from “%s” to “%s”: %s"
-msgstr ""
+msgstr "Súbor vyrovnávacej pamäte správ sa nepodarilo presunúť z „%s“ do „%s“: %s"
 
 #: ../src/EWS/camel/camel-ews-folder.c:1888
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1972
 #, c-format
 msgid "Could not load summary for “%s”"
-msgstr ""
+msgstr "Nepodarilo sa načítať súhrn pre „%s“"
 
 #: ../src/EWS/camel/camel-ews-folder.c:2339
 #, c-format
@@ -175,17 +176,17 @@ msgstr "Obnovuje sa priečinok „%s“"
 #: ../src/EWS/camel/camel-ews-folder.c:2551
 #, c-format
 msgid "Cannot perform actions on the folder while in offline mode"
-msgstr ""
+msgstr "Bez pripojenia sa s priečinkom nedajú vykonávať operácie"
 
 #: ../src/EWS/camel/camel-ews-folder.c:3336
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1823
 msgid "Apply message _filters to this folder"
-msgstr ""
+msgstr "Aplikovať _filtre na správy v tomto priečinku"
 
 #: ../src/EWS/camel/camel-ews-folder.c:3348
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1835
 msgid "Always check for _new mail in this folder"
-msgstr ""
+msgstr "Vždy kontrolovať _novú poštu v tomto priečinku"
 
 # PM: skôr zisťovanie
 #: ../src/EWS/camel/camel-ews-provider.c:26
@@ -196,11 +197,11 @@ msgstr "Kontrola novej pošty"
 #: ../src/EWS/camel/camel-ews-provider.c:28
 #: ../src/Microsoft365/camel/camel-m365-provider.c:22
 msgid "C_heck for new messages in all folders"
-msgstr ""
+msgstr "Z_isťovať novú poštu vo všetkých priečinkoch"
 
 #: ../src/EWS/camel/camel-ews-provider.c:30
 msgid "_Listen for server change notifications"
-msgstr ""
+msgstr "Oča_kávať upozornenia servera o zmenách"
 
 #: ../src/EWS/camel/camel-ews-provider.c:33
 #: ../src/Microsoft365/camel/camel-m365-provider.c:25
@@ -215,21 +216,21 @@ msgstr "_Aplikovať filtre na nové správy v Doručenej pošte na tomto serveri
 #: ../src/EWS/camel/camel-ews-provider.c:37
 #: ../src/Microsoft365/camel/camel-m365-provider.c:29
 msgid "Check new messages for _Junk contents"
-msgstr ""
+msgstr "Kontrolovať _nevyžiadaný obsah v nových správach"
 
 #: ../src/EWS/camel/camel-ews-provider.c:39
 #: ../src/Microsoft365/camel/camel-m365-provider.c:31
 msgid "Only check for Junk messages in the IN_BOX folder"
-msgstr ""
+msgstr "Kontrolovať nevyžiadanú poštu iba v priečinku _Doručená pošta"
 
 #: ../src/EWS/camel/camel-ews-provider.c:41
 #: ../src/Microsoft365/camel/camel-m365-provider.c:33
 msgid "Synchroni_ze remote mail locally in all folders"
-msgstr ""
+msgstr "_Synchronizovať vzdialenú poštu s lokálnou v každom priečinku"
 
 #: ../src/EWS/camel/camel-ews-provider.c:44
 msgid "Show _Public Folders beside user folders"
-msgstr ""
+msgstr "Zobraziť _verejné priečinky vedľa priečinkov používateľa"
 
 #: ../src/EWS/camel/camel-ews-provider.c:47
 #: ../src/Microsoft365/camel/camel-m365-provider.c:37
@@ -251,47 +252,53 @@ msgstr "Počet sú_bežných pripojení"
 
 #: ../src/EWS/camel/camel-ews-provider.c:55
 msgid "Override _User-Agent header value"
-msgstr ""
+msgstr "Prepísať hodnotu hlavičky _User-Agent"
 
 #: ../src/EWS/camel/camel-ews-provider.c:58
 msgid "Al_ways connect with HTTP/1"
-msgstr ""
+msgstr "Vž_dy sa pripájať cez HTTP/1"
 
 #: ../src/EWS/camel/camel-ews-provider.c:75
 msgid "NTLM"
-msgstr ""
+msgstr "NTLM"
 
 #: ../src/EWS/camel/camel-ews-provider.c:76
 msgid ""
 "This option will connect to the Exchange server using a plaintext password "
 "with NTLM authentication."
 msgstr ""
+"Pri pripojení k serveru Exchange sa použije heslo v otvorenom tvare a "
+"overenie totožnosti pomocou NTLM."
 
 #: ../src/EWS/camel/camel-ews-provider.c:83
 msgid "Basic"
-msgstr ""
+msgstr "Základné"
 
 #: ../src/EWS/camel/camel-ews-provider.c:84
 msgid ""
 "This option will connect to the Exchange server using a plaintext password "
 "with Basic authentication."
 msgstr ""
+"Pri pripojení k serveru Exchange sa použije heslo v otvorenom tvare a "
+"základné overenie totožnosti (Basic)."
 
 #: ../src/EWS/camel/camel-ews-provider.c:91
 msgid "Kerberos"
-msgstr ""
+msgstr "Kerberos"
 
 #: ../src/EWS/camel/camel-ews-provider.c:92
 msgid ""
 "This option will connect to the Exchange server using a Kerberos/GSSAPI "
 "authentication."
 msgstr ""
+"Pri pripojení k serveru Exchange sa použije overenie totožnosti pomocou "
+"Kerberos/GSSAPI."
 
 #: ../src/EWS/camel/camel-ews-store.c:313
 #: ../src/Microsoft365/camel/camel-m365-store.c:79
 #, c-format
 msgid "Session has no storage path"
-msgstr ""
+msgstr "Relácia nemá nastavenú cestu k úložisku"
 
 #. Translators: This composes a "Public Folders" folder name for case when
 #. * user has such in his store already. The %s is replaced with "Public Folders",
@@ -322,32 +329,32 @@ msgstr "Kontrolujú sa nastavenia „mimo kancelárie“"
 
 #: ../src/EWS/camel/camel-ews-store.c:1475
 msgid "Look up Exchange server categories"
-msgstr ""
+msgstr "Vyhľadať kategórie na serveri Exchange"
 
 #. Translators: The "%s" is a service URL, provided by the server
 #: ../src/EWS/camel/camel-ews-store.c:1547
 #, c-format
 msgid "Password will expire in %d day. Open “%s” to change it."
 msgid_plural "Password will expire in %d days. Open “%s” to change it."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Platnosť hesla uplynie o %d dní. Zmeníte ho otvorením adresy „%s“."
+msgstr[1] "Platnosť hesla uplynie o %d deň. Zmeníte ho otvorením adresy „%s“."
+msgstr[2] "Platnosť hesla uplynie o %d dni. Zmeníte ho otvorením adresy „%s“."
 
 #: ../src/EWS/camel/camel-ews-store.c:1553
 #, c-format
 msgid "Password will expire in one day."
 msgid_plural "Password will expire in %d days."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Platnosť hesla uplynie o %d dní."
+msgstr[1] "Platnosť hesla uplynie o jeden deň."
+msgstr[2] "Platnosť hesla uplynie o %d dni."
 
 #: ../src/EWS/camel/camel-ews-store.c:1779
 msgid "Updating foreign folder structure"
-msgstr ""
+msgstr "Aktualizuje sa štruktúra priečinkov iných používateľov"
 
 #: ../src/EWS/camel/camel-ews-store.c:1917
 msgid "Updating foreign folders"
-msgstr ""
+msgstr "Aktualizujú sa priečinky iných používateľov"
 
 #: ../src/EWS/camel/camel-ews-store.c:2334
 #: ../src/Microsoft365/camel/camel-m365-store.c:708
@@ -357,17 +364,17 @@ msgstr "Priečinok neexistuje: %s"
 
 #: ../src/EWS/camel/camel-ews-store.c:2680
 msgid "Cannot list EWS public folders in offline mode"
-msgstr ""
+msgstr "Bez pripojenia sa nedá zobraziť zoznam verejných priečinkov EWS"
 
 #: ../src/EWS/camel/camel-ews-store.c:2753
 msgid "Cannot find any EWS public folders"
-msgstr ""
+msgstr "Nenašli sa žiadne verejné priečinky EWS"
 
 #: ../src/EWS/camel/camel-ews-store.c:2865
 #: ../src/Microsoft365/camel/camel-m365-store.c:771
 #, c-format
 msgid "Cannot create folder “%s”, folder already exists"
-msgstr ""
+msgstr "Priečinok „%s“ sa nedá vytvoriť, pretože už existuje"
 
 #: ../src/EWS/camel/camel-ews-store.c:2880
 #, c-format
@@ -379,11 +386,15 @@ msgstr "Rodičovský priečinok %s neexistuje"
 msgid ""
 "Cannot create folder under “%s”, it is used for folders of other users only"
 msgstr ""
+"V priečinku „%s“ sa nedá vytvoriť podpriečinok. Je určený iba na "
+"priečinky iných používateľov."
 
 #: ../src/EWS/camel/camel-ews-store.c:2900
 #, c-format
 msgid "Cannot create folder under “%s”, it is used for public folders only"
 msgstr ""
+"V priečinku „%s“ sa nedá vytvoriť podpriečinok. Je určený iba na verejné "
+"priečinky."
 
 #: ../src/EWS/camel/camel-ews-store.c:3007
 #: ../src/Microsoft365/camel/camel-m365-store.c:956
@@ -395,11 +406,13 @@ msgstr "Priečinok neexistuje"
 #, c-format
 msgid "Cannot remove folder “%s”, it is used for folders of other users only"
 msgstr ""
+"Priečinok „%s“ sa nedá odstrániť. Je vyhradený pre priečinky iných "
+"používateľov."
 
 #: ../src/EWS/camel/camel-ews-store.c:3028
 #, c-format
 msgid "Cannot remove folder “%s”, it is used for public folders only"
-msgstr ""
+msgstr "Priečinok „%s“ sa nedá odstrániť. Je vyhradený pre verejné priečinky."
 
 #: ../src/EWS/camel/camel-ews-store.c:3183
 #: ../src/EWS/camel/camel-ews-store.c:3310
@@ -409,23 +422,23 @@ msgstr "Priečinok %s neexistuje"
 
 #: ../src/EWS/camel/camel-ews-store.c:3219
 msgid "Cannot move a foreign folder"
-msgstr ""
+msgstr "Priečinok iného používateľa sa nedá presunúť"
 
 #: ../src/EWS/camel/camel-ews-store.c:3236
 #, c-format
 msgid "No change key record for folder %s"
-msgstr ""
+msgstr "Chýba záznam o kľúči zmeny priečinka %s"
 
 #: ../src/EWS/camel/camel-ews-store.c:3266
 #, c-format
 msgid "Cannot both rename and move a folder at the same time"
-msgstr ""
+msgstr "Priečinok sa nedá naraz premenovať aj presunúť"
 
 #: ../src/EWS/camel/camel-ews-store.c:3297
 #: ../src/EWS/camel/camel-ews-store.c:3320
 #, c-format
 msgid "Cannot find folder ID for parent folder %s"
-msgstr ""
+msgstr "Nepodarilo sa nájsť identifikátor nadradeného priečinka %s"
 
 #. convert well-known names to their non-localized form
 #: ../src/EWS/camel/camel-ews-store.c:3310
@@ -444,14 +457,12 @@ msgstr "Server Exchange %s"
 #: ../src/EWS/camel/camel-ews-store.c:3372
 #, c-format
 msgid "Exchange service for %s on %s"
-msgstr ""
+msgstr "Služba Exchange pre používateľa %s na serveri %s"
 
 #: ../src/EWS/camel/camel-ews-store.c:3436
 #: ../src/Microsoft365/camel/camel-m365-store.c:1526
-#, fuzzy
-#| msgid "Could not locate Trash folder"
 msgid "Could not locate Inbox folder"
-msgstr "Nepodarilo sa nájsť priečinok Kôš"
+msgstr "Nepodarilo sa nájsť priečinok Doručená pošta"
 
 #: ../src/EWS/camel/camel-ews-store.c:3448
 #: ../src/Microsoft365/camel/camel-m365-store.c:1538
@@ -461,44 +472,49 @@ msgstr "Nepodarilo sa nájsť priečinok Kôš"
 #: ../src/EWS/camel/camel-ews-store.c:3485
 #: ../src/Microsoft365/camel/camel-m365-store.c:1576
 msgid "Could not locate Junk folder"
-msgstr ""
+msgstr "Nepodarilo sa nájsť priečinok Nevyžiadaná pošta"
 
 #: ../src/EWS/camel/camel-ews-store.c:3677
 #: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:60
 msgid "Cannot subscribe EWS folders in offline mode"
-msgstr ""
+msgstr "Bez pripojenia sa nedá prihlásiť na odber priečinkov EWS"
 
 #: ../src/EWS/camel/camel-ews-store.c:3700
 #, c-format
 msgid "Cannot subscribe folder “%s”, no public folder available"
 msgstr ""
+"Na odber priečinka „%s“ sa nedá prihlásiť. Nie je dostupný žiadny verejný"
+" priečinok."
 
 #: ../src/EWS/camel/camel-ews-store.c:3710
 #, c-format
 msgid "Cannot subscribe folder “%s”, folder not found"
-msgstr ""
+msgstr "Na odber priečinka „%s“ sa nedá prihlásiť. Priečinok sa nenašiel."
 
 #: ../src/EWS/camel/camel-ews-store.c:3719
-#, fuzzy, c-format
-#| msgid "Folder %s does not exist"
+#, c-format
 msgid "Cannot subscribe folder “%s”, folder ID not found"
-msgstr "Priečinok %s neexistuje"
+msgstr ""
+"Na odber priečinka „%s“ sa nedá prihlásiť. Identifikátor priečinka sa "
+"nenašiel."
 
 #: ../src/EWS/camel/camel-ews-store.c:3730
 #, c-format
 msgid "Cannot subscribe folder “%s”, public folder root not found"
 msgstr ""
+"Na odber priečinka „%s“ sa nedá prihlásiť. Koreňový priečinok verejných "
+"priečinkov sa nenašiel."
 
 #: ../src/EWS/camel/camel-ews-store.c:3806
 msgid "Cannot unsubscribe EWS folders in offline mode"
-msgstr ""
+msgstr "Bez pripojenia sa nedá zrušiť odber priečinkov EWS"
 
 #: ../src/EWS/camel/camel-ews-store.c:3917
 #: ../src/Microsoft365/camel/camel-m365-store.c:1884
 #: ../src/Microsoft365/camel/camel-m365-store.c:1897
 #, c-format
 msgid "You must be working online to complete this operation"
-msgstr ""
+msgstr "Na dokončenie tejto operácie musíte pracovať v pripojenom režime"
 
 #: ../src/EWS/camel/camel-ews-store.c:3989
 #: ../src/EWS/camel/camel-ews-store.c:4026
@@ -509,7 +525,7 @@ msgstr "Ruší sa nastavenie stavu „mimo kancelárie“"
 
 #: ../src/EWS/camel/camel-ews-store.h:39
 msgid "Foreign Folders"
-msgstr ""
+msgstr "Priečinky iných používateľov"
 
 #: ../src/EWS/camel/camel-ews-store.h:41
 msgid "Public Folders"
@@ -518,21 +534,21 @@ msgstr "Verejné priečinky"
 #: ../src/EWS/camel/camel-ews-transport.c:295
 #, c-format
 msgid "Exchange mail delivery via %s"
-msgstr ""
+msgstr "Doručovanie pošty Exchange cez %s"
 
 #: ../src/EWS/camel/camel-ews-transport.c:344
 #: ../src/Microsoft365/camel/camel-m365-transport.c:282
 msgid "Cannot send message with no From address"
-msgstr ""
+msgstr "Správa bez adresy odosielateľa sa nedá odoslať"
 
 #: ../src/EWS/camel/camel-ews-transport.c:350
 msgid "Exchange server cannot send message with multiple From addresses"
-msgstr ""
+msgstr "Server Exchange nedokáže odoslať správu s viacerými adresami odosielateľa"
 
 #: ../src/EWS/camel/camel-ews-transport.c:360
 #: ../src/Microsoft365/camel/camel-m365-transport.c:297
 msgid "Failed to read From address"
-msgstr ""
+msgstr "Nepodarilo sa prečítať adresu odosielateľa"
 
 #: ../src/EWS/camel/camel-ews-transport.c:370
 #: ../src/Microsoft365/camel/camel-m365-transport.c:307
@@ -549,6 +565,8 @@ msgid ""
 "This option will use an OAuth 2.0 access token to connect to the Office365."
 "com server"
 msgstr ""
+"Pri pripojení k serveru Office365.com sa použije prístupový token OAuth "
+"2.0"
 
 #: ../src/EWS/common/e-ews-calendar-utils.c:1311
 #, c-format
@@ -556,11 +574,13 @@ msgid ""
 "Cannot store this recurrence. Change it to simple single daily, weekly, "
 "monthly or yearly recurrence without exceptions and with start date."
 msgstr ""
+"Toto opakovanie sa nedá uložiť. Nastavte jednoduché denné, týždenné, "
+"mesačné alebo ročné opakovanie bez výnimiek a zadajte dátum začiatku."
 
 #: ../src/EWS/common/e-ews-camel-common.c:386
 #, c-format
 msgid "CreateItem call failed to return ID for new message"
-msgstr ""
+msgstr "Volanie CreateItem nevrátilo identifikátor novej správy"
 
 #: ../src/EWS/common/e-ews-connection.c:349
 #, c-format
@@ -571,17 +591,17 @@ msgstr "Žiadna odpoveď: %s"
 #, c-format
 msgid "Exchange server is busy, waiting to retry (%d:%02d minute)"
 msgid_plural "Exchange server is busy, waiting to retry (%d:%02d minutes)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Server Exchange je zaneprázdnený. Ďalší pokus o %d:%02d min."
+msgstr[1] "Server Exchange je zaneprázdnený. Ďalší pokus o %d:%02d min."
+msgstr[2] "Server Exchange je zaneprázdnený. Ďalší pokus o %d:%02d min."
 
 #: ../src/EWS/common/e-ews-connection.c:526
 #, c-format
 msgid "Exchange server is busy, waiting to retry (%d second)"
 msgid_plural "Exchange server is busy, waiting to retry (%d seconds)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Server Exchange je zaneprázdnený. Ďalší pokus o %d sekúnd."
+msgstr[1] "Server Exchange je zaneprázdnený. Ďalší pokus o %d sekundu."
+msgstr[2] "Server Exchange je zaneprázdnený. Ďalší pokus o %d sekundy."
 
 #: ../src/EWS/common/e-ews-connection.c:696
 msgid "Authentication failed"
@@ -589,65 +609,65 @@ msgstr "Overenie totožnosti zlyhalo"
 
 #: ../src/EWS/common/e-ews-connection.c:2561
 msgid "Failed to parse autodiscover response XML"
-msgstr ""
+msgstr "Nepodarilo sa analyzovať odpoveď automatického zisťovania vo formáte XML"
 
 #: ../src/EWS/common/e-ews-connection.c:2567
 msgid "Failed to find <Autodiscover> element"
-msgstr ""
+msgstr "Nepodarilo sa nájsť prvok <Autodiscover>"
 
 #: ../src/EWS/common/e-ews-connection.c:2577
 msgid "Failed to find <Response> element"
-msgstr ""
+msgstr "Nepodarilo sa nájsť prvok <Response>"
 
 #: ../src/EWS/common/e-ews-connection.c:2587
 msgid "Failed to find <Account> element"
-msgstr ""
+msgstr "Nepodarilo sa nájsť prvok <Account>"
 
 #: ../src/EWS/common/e-ews-connection.c:2632
 msgid "Failed to find <ASUrl> in autodiscover response"
-msgstr ""
+msgstr "V odpovedi služby Autodiscover sa nepodarilo nájsť prvok <ASUrl>"
 
 #: ../src/EWS/common/e-ews-connection.c:2708
 msgid "URL cannot be NULL"
-msgstr ""
+msgstr "Adresa URL nesmie mať hodnotu NULL"
 
 #: ../src/EWS/common/e-ews-connection.c:3133
 msgid "Email address is missing a domain part"
-msgstr ""
+msgstr "V e-mailovej adrese chýba doména"
 
 #: ../src/EWS/common/e-ews-connection.c:3342
 msgid "Failed to parse oab XML"
-msgstr ""
+msgstr "Nepodarilo sa spracovať XML adresára kontaktov na prácu bez pripojenia"
 
 #: ../src/EWS/common/e-ews-connection.c:3380
 msgid "Failed to find <OAB> element\n"
-msgstr ""
+msgstr "Nepodarilo sa nájsť prvok <OAB>\n"
 
 #: ../src/EWS/common/e-ews-connection.c:6665
 msgctxt "FreeBusyType"
 msgid "Working elsewhere"
-msgstr ""
+msgstr "Pracuje inde"
 
 #: ../src/EWS/common/e-ews-connection.c:8945
 msgid "Requires at least Microsoft Exchange 2010 SP1 server"
-msgstr ""
+msgstr "Vyžaduje sa server Microsoft Exchange 2010 SP1 alebo novší"
 
 #: ../src/EWS/common/e-ews-connection.c:9046
 msgid "Requires at least Microsoft Exchange 2013 server"
-msgstr ""
+msgstr "Vyžaduje sa server Microsoft Exchange 2013 alebo novší"
 
 #: ../src/EWS/common/e-ews-connection.c:9199
 msgid "Requires at least Microsoft Exchange 2010 server"
-msgstr ""
+msgstr "Vyžaduje sa server Microsoft Exchange 2010 alebo novší"
 
 #: ../src/EWS/common/e-ews-connection.c:9339
 msgid "Requires at least Microsoft Exchange 2007 SP1 server"
-msgstr ""
+msgstr "Vyžaduje sa server Microsoft Exchange 2007 SP1 alebo novší"
 
 #: ../src/EWS/common/e-ews-connection-utils.c:205
 #, c-format
 msgid "Password expired. Change password at “%s”."
-msgstr ""
+msgstr "Platnosť hesla uplynula. Zmeňte ho na adrese „%s“."
 
 #: ../src/EWS/common/e-ews-connection-utils.c:208
 msgid "Password expired."
@@ -655,17 +675,17 @@ msgstr "Platnosť hesla vypršala."
 
 #: ../src/EWS/common/e-ews-folder.c:785
 msgid "Cannot add folder, unsupported folder type"
-msgstr ""
+msgstr "Priečinok sa nedá pridať. Tento typ priečinka nie je podporovaný."
 
 #: ../src/EWS/common/e-ews-folder.c:790
 msgid "Cannot add folder, master source not found"
-msgstr ""
+msgstr "Priečinok sa nedá pridať. Hlavný zdroj sa nenašiel."
 
 #: ../src/EWS/common/e-ews-folder.c:830
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:85
 #, c-format
 msgid "Cannot add folder, folder already exists as “%s”"
-msgstr ""
+msgstr "Priečinok sa nedá pridať. Už existuje pod názvom „%s“."
 
 #. Translators: This is a user-visible string, display name of an OAuth2 service.
 #: ../src/EWS/common/e-oauth2-service-office365.c:157
@@ -676,17 +696,19 @@ msgstr "Office365"
 #: ../src/EWS/common/e-oauth2-service-office365.c:480
 #, c-format
 msgid "Failed to acquire PRT SSO cookie: %s"
-msgstr ""
+msgstr "Nepodarilo sa získať súbor cookie na jednotné prihlásenie pomocou PRT: %s"
 
 #: ../src/EWS/evolution/e-book-config-ews.c:87
 msgid "Use only _primary contact email address"
-msgstr ""
+msgstr "Použiť iba _hlavnú e-mailovú adresu kontaktu"
 
 #: ../src/EWS/evolution/e-book-config-ews.c:88
 msgid ""
 "When checked, the contacts looked up in the online Global Address List will "
 "contain only the primary email address"
 msgstr ""
+"Ak je táto možnosť zapnutá, kontakty vyhľadané v globálnom zozname adries"
+" na serveri budú obsahovať iba hlavnú e-mailovú adresu"
 
 #: ../src/EWS/evolution/e-book-config-ews.c:100
 msgid "_Fetch contact photos"
@@ -694,35 +716,33 @@ msgstr "Zí_skať fotografie kontaktu"
 
 #: ../src/EWS/evolution/e-book-config-ews.c:101
 msgid "Tries to look up for user photo"
-msgstr ""
+msgstr "Pokúsi sa vyhľadať fotografiu používateľa"
 
 #: ../src/EWS/evolution/e-cal-config-ews.c:72
 msgid "Show events in time before and after today, in weeks"
-msgstr ""
+msgstr "Počet týždňov pred dneškom a po dnešku, za ktoré sa majú zobraziť udalosti"
 
 #: ../src/EWS/evolution/e-cal-config-ews.c:75
 msgid "_Before:"
-msgstr ""
+msgstr "_Pred dneškom:"
 
 #: ../src/EWS/evolution/e-cal-config-ews.c:94
 msgid "_After:"
-msgstr ""
+msgstr "_Po dnešku:"
 
 #: ../src/EWS/evolution/e-ews-comp-editor-extension.c:246
 #: ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:209
 msgid "Online Meeting"
-msgstr ""
+msgstr "Online stretnutie"
 
 #: ../src/EWS/evolution/e-ews-comp-editor-extension.c:248
 #: ../src/Microsoft365/evolution/e-m365-comp-editor-extension.c:211
 msgid "Create the meeting as an online meeting in the main user calendar"
-msgstr ""
+msgstr "Vytvoriť online stretnutie v hlavnom kalendári používateľa"
 
 #: ../src/EWS/evolution/e-ews-config-lookup.c:181
-#, fuzzy
-#| msgid "Exchange Web Services Plugin"
 msgid "Exchange Web Services autodiscovery"
-msgstr "Zásuvný modul služieb Exchange cez web"
+msgstr "Automatické zisťovanie nastavení Exchange Web Services"
 
 #: ../src/EWS/evolution/e-ews-config-lookup.c:206
 #, c-format
@@ -737,7 +757,7 @@ msgstr "URL _hostiteľa: %s"
 #: ../src/EWS/evolution/e-ews-config-lookup.c:215
 #, c-format
 msgid "OAB URL: %s"
-msgstr ""
+msgstr "Adresa URL adresára OAB: %s"
 
 #: ../src/EWS/evolution/e-ews-config-lookup.c:312
 #, c-format
@@ -756,7 +776,7 @@ msgstr "Veľkosť"
 #: ../src/EWS/evolution/e-ews-config-utils.c:606
 #: ../src/EWS/evolution/e-ews-config-utils.c:611
 msgid "Unable to retrieve folder size information"
-msgstr ""
+msgstr "Nepodarilo sa získať informácie o veľkosti priečinka"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:740
 msgid "Folder Sizes"
@@ -777,12 +797,12 @@ msgstr "Získava sa zoznam priečinkov…"
 #: ../src/EWS/evolution/e-ews-config-utils.c:858
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:657
 msgid "Subscribe to folder of other EWS user…"
-msgstr ""
+msgstr "Prihlásiť sa na odber priečinka iného používateľa EWS…"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1051
 #, c-format
 msgid "Cannot edit permissions of folder “%s”, choose other folder."
-msgstr ""
+msgstr "Oprávnenia priečinka „%s“ sa nedajú upraviť. Vyberte iný priečinok."
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1132
 msgid "Folder Sizes…"
@@ -790,7 +810,7 @@ msgstr "Veľkosti priečinkov…"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1139
 msgid "Subscribe to folder of other user…"
-msgstr ""
+msgstr "Prihlásiť sa na odber priečinka iného používateľa…"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1148
 #: ../src/EWS/evolution/e-ews-config-utils.c:1501
@@ -803,23 +823,23 @@ msgstr "Oprávnenia…"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1150
 msgid "Edit EWS folder permissions"
-msgstr ""
+msgstr "Upraviť oprávnenia priečinka EWS"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1503
 msgid "Edit EWS calendar permissions"
-msgstr ""
+msgstr "Upraviť oprávnenia kalendára EWS"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1534
 msgid "Edit EWS tasks permissions"
-msgstr ""
+msgstr "Upraviť oprávnenia úloh EWS"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1565
 msgid "Edit EWS memos permissions"
-msgstr ""
+msgstr "Upraviť oprávnenia poznámok EWS"
 
 #: ../src/EWS/evolution/e-ews-config-utils.c:1596
 msgid "Edit EWS contacts permissions"
-msgstr ""
+msgstr "Upraviť oprávnenia kontaktov EWS"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:67
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:388
@@ -870,12 +890,12 @@ msgstr "Prispievateľ"
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:119
 msgctxt "PermissionsLevel"
 msgid "Free/Busy time"
-msgstr ""
+msgstr "Voľný a obsadený čas"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:121
 msgctxt "PermissionsLevel"
 msgid "Free/Busy time, subject, location"
-msgstr ""
+msgstr "Voľný a obsadený čas, predmet a miesto"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:123
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:411
@@ -906,7 +926,7 @@ msgstr "Neznámy"
 #: ../src/EWS/evolution/e-ews-search-user.c:424
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:967
 msgid "Name"
-msgstr ""
+msgstr "Meno"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:859
 msgid "Permission level"
@@ -914,7 +934,7 @@ msgstr "Úroveň oprávnenia"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:911
 msgid "Edit EWS folder permissions…"
-msgstr ""
+msgstr "Upraviť oprávnenia priečinka EWS…"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:936
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:678
@@ -951,12 +971,12 @@ msgstr "Žiadne"
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1127
 msgctxt "Permissions"
 msgid "Free/Busy time"
-msgstr ""
+msgstr "Voľný a obsadený čas"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1132
 msgctxt "Permissions"
 msgid "Free/Busy time, subject, location"
-msgstr ""
+msgstr "Voľný a obsadený čas, predmet a miesto"
 
 #: ../src/EWS/evolution/e-ews-edit-folder-permissions.c:1138
 msgctxt "Permissions"
@@ -1030,7 +1050,7 @@ msgstr "Čítajú sa oprávnenia priečinka. Prosím, čakajte…"
 #: ../src/EWS/evolution/e-ews-ooo-notificator.c:149
 #: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:136
 msgid "Unset on Server"
-msgstr ""
+msgstr "Zrušiť nastavenie na serveri"
 
 #: ../src/EWS/evolution/e-ews-ooo-notificator.c:150
 #: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:137
@@ -1061,14 +1081,14 @@ msgstr[2] "Našli sa %d používatelia"
 #, c-format
 msgid "Found more than 100 users, but showing only first %d"
 msgid_plural "Found more than 100 users, but showing only first %d"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Našlo sa viac ako 100 používateľov. Zobrazuje sa iba prvých %d."
+msgstr[1] "Našlo sa viac ako 100 používateľov. Zobrazuje sa iba %d používateľ."
+msgstr[2] "Našlo sa viac ako 100 používateľov. Zobrazujú sa iba prví %d používatelia."
 
 #: ../src/EWS/evolution/e-ews-search-user.c:346
 #: ../src/EWS/evolution/e-ews-search-user.c:533
 msgid "Search for a user"
-msgstr ""
+msgstr "Vyhľadať používateľa"
 
 #: ../src/EWS/evolution/e-ews-search-user.c:355
 msgid "Searching…"
@@ -1080,11 +1100,11 @@ msgstr "E-mail"
 
 #: ../src/EWS/evolution/e-ews-search-user.c:467
 msgid "Choose EWS user…"
-msgstr ""
+msgstr "Vybrať používateľa EWS…"
 
 #: ../src/EWS/evolution/e-ews-search-user.c:490
 msgid "_Search:"
-msgstr "Vy_hľadať:"
+msgstr "_Hľadať:"
 
 #. Translators: The '%s' is replaced with user name, to whom the foreign mailbox belongs.
 #. * Example result: "Mailbox — John Smith"
@@ -1097,7 +1117,7 @@ msgstr "Poštová schránka — %s"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:263
 msgid "Cannot test foreign folder availability when the account is offline"
-msgstr ""
+msgstr "Bez pripojenia účtu sa nedá overiť dostupnosť priečinka iného používateľa"
 
 #. Translators: This is used as a calendar name; it constructs "User Name - Availability" string shown in UI
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:325
@@ -1111,6 +1131,8 @@ msgid ""
 "Folder “%s” not found. Either it does not exist or you do not have "
 "permission to access it."
 msgstr ""
+"Priečinok „%s“ sa nenašiel. Buď neexistuje, alebo nemáte oprávnenie na "
+"prístup k nemu."
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:362
 #: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:79
@@ -1130,7 +1152,7 @@ msgstr "Kalendár"
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:480
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:761
 msgid "Free/Busy as Calendar"
-msgstr ""
+msgstr "Zobraziť diár ako kalendár"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:482
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:762
@@ -1145,7 +1167,7 @@ msgstr "Úlohy"
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:501
 #, c-format
 msgid "Testing availability of folder “%s” of user “%s”, please wait…"
-msgstr ""
+msgstr "Overuje sa dostupnosť priečinka „%s“ používateľa „%s“. Počkajte, prosím…"
 
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:540
 msgid "Cannot search for user when the account is offline"
@@ -1174,7 +1196,7 @@ msgstr "Zahrnúť _podpriečinky"
 #: ../src/EWS/evolution/e-ews-subscribe-foreign-folder.c:863
 #, c-format
 msgid "User name “%s” is ambiguous, specify it more precisely, please"
-msgstr ""
+msgstr "Meno používateľa „%s“ nie je jednoznačné. Spresnite ho."
 
 #. Translators: This is used to name foreign folder.
 #. * The first '%s' is replaced with user name to whom the folder belongs,
@@ -1189,7 +1211,7 @@ msgstr "%s — %s"
 
 #: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:260
 msgid "Querying Autodiscover service"
-msgstr ""
+msgstr "Odosiela sa požiadavka službe Autodiscover"
 
 #: ../src/EWS/evolution/e-mail-config-ews-autodiscover.c:353
 msgid "Fetch _URL"
@@ -1198,12 +1220,12 @@ msgstr "Získať _URL"
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:193
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:112
 msgid "Configuration"
-msgstr ""
+msgstr "Konfigurácia"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:211
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:130
 msgid "User_name:"
-msgstr ""
+msgstr "Po_užívateľské meno:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:225
 msgid "_Host URL:"
@@ -1211,12 +1233,12 @@ msgstr "URL _hostiteľa:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:244
 msgid "OAB U_RL:"
-msgstr ""
+msgstr "Adresa U_RL adresára OAB:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:258
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:144
 msgid "Open _Mailbox of other user"
-msgstr ""
+msgstr "Otvoriť _poštovú schránku iného používateľa"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:302
 msgid "S_earch…"
@@ -1229,34 +1251,34 @@ msgstr "Overenie totožnosti"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:337
 msgid "Use _protocol version 2.0 (for school and organization accounts)"
-msgstr ""
+msgstr "Použiť _protokol verzie 2.0 (pre školské a organizačné účty)"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:344
 msgid "_Override Office365 OAuth2 settings"
-msgstr ""
+msgstr "_Prepísať nastavenia OAuth2 pre Office 365"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:348
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:426
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:213
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:291
 msgid "Help…"
-msgstr ""
+msgstr "Pomocník…"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:355
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:220
 msgid "Application I_D:"
-msgstr ""
+msgstr "I_D aplikácie:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:378
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:243
 msgid "There is not set any default application ID"
-msgstr ""
+msgstr "Nie je nastavený predvolený identifikátor aplikácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:379
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:244
 #, c-format
 msgid "Default application ID is “%s”"
-msgstr ""
+msgstr "Predvolený identifikátor aplikácie je „%s“"
 
 #. Translators: 'Tenant ID' here means a term used by Microsoft to identify a company or organization in an Office 365 world.
 #. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
@@ -1265,20 +1287,20 @@ msgstr ""
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:383
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:248
 msgid "_Tenant ID:"
-msgstr ""
+msgstr "ID _nájomníka:"
 
 #. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in an Office 365 world. Same for 'common', it's a default URL path.
 #. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:408
 msgid "Default tenant ID is “common“"
-msgstr ""
+msgstr "Predvolený identifikátor nájomníka je „common“"
 
 #. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in an Office 365 world.
 #. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:411
 #, c-format
 msgid "Default tenant ID is “%s”"
-msgstr ""
+msgstr "Predvolený identifikátor nájomníka je „%s“"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:416
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:281
@@ -1288,7 +1310,7 @@ msgstr "Pokročilé _nastavenia"
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:434
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:299
 msgid "_Endpoint host:"
-msgstr ""
+msgstr "Hos_titeľ koncového bodu:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:457
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:460
@@ -1296,11 +1318,11 @@ msgstr ""
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:325
 #, c-format
 msgid "Default endpoint host is “%s”"
-msgstr ""
+msgstr "Predvolený hostiteľ koncového bodu je „%s“"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:463
 msgid "Red_irect URI:"
-msgstr ""
+msgstr "Adresa URI p_resmerovania:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:486
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:489
@@ -1308,11 +1330,11 @@ msgstr ""
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:354
 #, c-format
 msgid "Default redirect URI is “%s”"
-msgstr ""
+msgstr "Predvolená adresa URI presmerovania je „%s“"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:492
 msgid "Re_source URI:"
-msgstr ""
+msgstr "Adresa URI _zdroja:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:515
 #, c-format
@@ -1320,28 +1342,30 @@ msgid ""
 "Default resource URI is derived from the Host URL, or it can eventually fall "
 "back to “%s”."
 msgstr ""
+"Predvolená adresa URI zdroja sa odvodí z adresy URL hostiteľa. Ak sa to "
+"nepodarí, použije sa „%s“."
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:771
 msgid "Host URL is not valid"
-msgstr ""
+msgstr "Adresa URL hostiteľa je neplatná"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:775
 msgid "Host URL cannot be empty"
-msgstr ""
+msgstr "Adresa URL hostiteľa nesmie byť prázdna"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:786
 msgid "OAB URL is not valid"
-msgstr ""
+msgstr "Adresa URL adresára OAB je neplatná"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:796
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:516
 msgid "User name cannot be empty"
-msgstr ""
+msgstr "Meno používateľa nemôže byť prázdne"
 
 #: ../src/EWS/evolution/e-mail-config-ews-backend.c:810
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:535
 msgid "Application ID cannot be empty"
-msgstr ""
+msgstr "Identifikátor aplikácie nesmie byť prázdny"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:389
 msgctxt "PermissionsLevel"
@@ -1360,53 +1384,53 @@ msgstr "Editor (môže čítať, vytvárať a upravovať položky)"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:496
 msgid "Delegate permissions"
-msgstr ""
+msgstr "Oprávnenia delegáta"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:514
 msgid "C_alendar"
-msgstr ""
+msgstr "K_alendár"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:517
 msgid "_Delegate receives copies of meeting-related messages sent to me"
-msgstr ""
+msgstr "_Delegát dostáva kópie správ o stretnutiach, ktoré sú adresované mne"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:522
 msgid "_Tasks"
-msgstr ""
+msgstr "Ú_lohy"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:525
 msgid "_Inbox"
-msgstr ""
+msgstr "_Doručená pošta"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:528
 msgid "C_ontacts"
-msgstr ""
+msgstr "K_ontakty"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:531
 msgid "_Notes"
-msgstr ""
+msgstr "_Poznámky"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:534
 msgid "_Journal"
-msgstr ""
+msgstr "_Denník"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:537
 #, c-format
 msgid "Delegate “%s” has the following permissions"
-msgstr ""
+msgstr "Delegát „%s“ má tieto oprávnenia"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:555
 msgid "Delegate can see my _private items"
-msgstr ""
+msgstr "Delegát môže vidieť moje _súkromné položky"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:877
 msgid "Retrieving current user permissions, please wait…"
-msgstr ""
+msgstr "Získavajú sa aktuálne oprávnenia používateľa. Počkajte, prosím…"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1000
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1547
 msgid "Delegates"
-msgstr ""
+msgstr "Delegáti"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1024
 msgid ""
@@ -1415,12 +1439,18 @@ msgid ""
 "send-on-behalf-of permissions, close this dialog box, right-click the "
 "folder, click Permissions and change the options there."
 msgstr ""
+"Delegáti môžu vo vašom mene odosielať položky vrátane pozvánok na "
+"stretnutia a odpovedí na ne. Ak chcete udeliť iba prístup k priečinku bez"
+" práva odosielať správy vo vašom mene, zatvorte toto okno. Kliknite "
+"pravým tlačidlom myši na priečinok, vyberte Oprávnenia a upravte ich tam."
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1075
 msgid ""
 "Deliver meeting requests addressed to me and responses to meeting requests "
 "where I am the organizer to:"
 msgstr ""
+"Pozvánky na stretnutia adresované mne a odpovede na pozvánky na "
+"stretnutia, ktoré organizujem, doručovať:"
 
 #. new-line break, because GtkRadioButton doesn't allow wrapping of the inner label
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1086
@@ -1428,20 +1458,20 @@ msgid ""
 "My delegates only, but _send a copy of meeting requests\n"
 "and responses to me (recommended)"
 msgstr ""
+"Iba mojim delegátom, ale _poslať mi kópiu pozvánok\n"
+"a odpovedí (odporúčané)"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1093
 msgid "My d_elegates only"
-msgstr ""
+msgstr "Iba mojim d_elegátom"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1100
 msgid "My delegates a_nd me"
-msgstr ""
+msgstr "Mojim delegátom _aj mne"
 
 #: ../src/EWS/evolution/e-mail-config-ews-delegates-page.c:1619
-#, fuzzy
-#| msgid "Retrieving \"Out of Office\" settings"
 msgid "Retrieving “Delegates” settings"
-msgstr "Preberanie nastavení „mimo kancelárie“"
+msgstr "Získavajú sa nastavenia delegátov"
 
 #: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:216
 #: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:330
@@ -1454,11 +1484,11 @@ msgstr "Veľkosti p_riečinkov"
 
 #: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:234
 msgid "View the size of all Exchange folders"
-msgstr ""
+msgstr "Zobraziť veľkosť všetkých priečinkov na serveri Exchange"
 
 #: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:245
 msgid "_Reset Synchronization Tags"
-msgstr ""
+msgstr "_Obnoviť synchronizačné značky"
 
 #: ../src/EWS/evolution/e-mail-config-ews-folder-sizes-page.c:256
 msgid ""
@@ -1468,10 +1498,14 @@ msgid ""
 "already locally stored messages. The change will take effect the next time "
 "the folders are refreshed."
 msgstr ""
+"Ak sa dlhšie nepripojíte k serveru, priečinky môžu prestať byť "
+"synchronizované. Po obnovení synchronizačných značiek sa priečinky pri "
+"najbližšom obnovení úplne aktualizujú. Správy už uložené v počítači sa "
+"nebudú sťahovať znova."
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:203
 msgid "Locating offline address books"
-msgstr ""
+msgstr "Vyhľadávajú sa adresáre kontaktov na prácu bez pripojenia"
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:255
 #: ../src/EWS/registry/e-ews-backend.c:504
@@ -1483,10 +1517,8 @@ msgid "Cache o_ffline address book"
 msgstr "Uložiť adresár kontaktov na prácu o_ffline"
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:308
-#, fuzzy
-#| msgid "Global Address list"
 msgid "Select ad_dress list:"
-msgstr "Globálny zoznam adries"
+msgstr "Vyberte _zoznam adries:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-gal.c:332
 msgid "Fetch List"
@@ -1511,7 +1543,7 @@ msgstr ""
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:394
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:439
 msgid "Do _not send Out of Office replies"
-msgstr ""
+msgstr "_Neodosielať automatické odpovede počas neprítomnosti"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:402
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:447
@@ -1521,7 +1553,7 @@ msgstr "Odo_slať odpovede mimo kancelárie"
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:410
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:455
 msgid "Send Out of Office replies only _during this time period:"
-msgstr ""
+msgstr "Odosielať odpovede počas neprítomnosti iba _v tomto období:"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:430
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:475
@@ -1555,73 +1587,69 @@ msgstr "Správa na poslanie mimo organizácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:535
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:578
-#, fuzzy
-#| msgid "Message to be sent outside organization"
 msgid "Do not reply to senders outside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "Neodpovedať odosielateľom mimo organizácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:538
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:581
-#, fuzzy
-#| msgid "Message to be sent outside organization"
 msgid "Reply only to known senders outside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "Odpovedať iba známym odosielateľom mimo organizácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:541
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:584
-#, fuzzy
-#| msgid "Message to be sent outside organization"
 msgid "Reply to any sender outside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "Odpovedať všetkým odosielateľom mimo organizácie"
 
 #: ../src/EWS/evolution/e-mail-config-ews-ooo-page.c:975
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:901
-#, fuzzy
-#| msgid "Retrieving \"Out of Office\" settings"
 msgid "Retrieving “Out of Office” settings"
-msgstr "Preberanie nastavení „mimo kancelárie“"
+msgstr "Získavajú sa nastavenia funkcie „Mimo kancelárie“"
 
 #. Translators: the first %s is replaced with a user name, the second %s is replaced with an email address of that user
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:109
 #, c-format
 msgid "%s (%s) has invited you to view his or her Microsoft Exchange calendar."
 msgstr ""
+"Pozvánka od používateľa %s (%s) na zobrazenie jeho kalendára na serveri "
+"Microsoft Exchange."
 
 #. Translators: the first %s is replaced with a user name, the second %s is replaced with an email address of that user
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:112
 #, c-format
 msgid "%s (%s) has invited you to view his or her Microsoft Exchange folder."
 msgstr ""
+"Pozvánka od používateľa %s (%s) na zobrazenie jeho priečinka na serveri "
+"Microsoft Exchange."
 
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:122
 msgid "Click the Subscribe button to add it to Evolution."
 msgstr ""
+"Kliknutím na tlačidlo Prihlásiť sa na odber ho pridáte do aplikácie "
+"Evolution."
 
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:124
 msgid "Subscribe"
-msgstr ""
+msgstr "Prihlásiť sa na odber"
 
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:133
 msgid "Failed to extract sharing information from provided data."
-msgstr ""
+msgstr "Z poskytnutých údajov sa nepodarilo získať informácie o zdieľaní."
 
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:202
 msgid "EWS Sharing Metadata"
-msgstr ""
+msgstr "Metaúdaje o zdieľaní EWS"
 
 #: ../src/EWS/evolution/e-mail-formatter-ews-sharing-metadata.c:203
 msgid "Display part as EWS sharing metadata"
-msgstr ""
+msgstr "Zobraziť časť ako metaúdaje o zdieľaní EWS"
 
 #: ../src/EWS/evolution/e-mail-part-ews-sharing-metadata.c:159
 msgid "Subscribing EWS folder…"
-msgstr ""
+msgstr "Prihlasuje sa na odber priečinka EWS…"
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:1
-#, fuzzy
-#| msgid "Autodiscover failed: %s"
 msgid "Autodiscovery query failed."
-msgstr "Automatické zisťovanie zlyhalo: %s"
+msgstr "Požiadavka na automatické zistenie nastavení zlyhala."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:2
 msgid "The reported error was “{0}”."
@@ -1629,153 +1657,151 @@ msgstr "Ohlásená chyba bola „{0}."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:3
 msgid "Failed to locate offline address books."
-msgstr ""
+msgstr "Nepodarilo sa nájsť adresáre kontaktov na prácu bez pripojenia."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:4
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:765
-#, fuzzy
-#| msgid ""
-#| "Unable to fetch out of office settings: \n"
-#| "%s"
 msgid "Failed to retrieve “Out of Office” settings."
-msgstr ""
-"Nemožno prevziať nastavenia „mimo kancelárie“: \n"
-"%s"
+msgstr "Nepodarilo sa získať nastavenia funkcie „Mimo kancelárie“."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:5
-#, fuzzy
-#| msgid ""
-#| "Unable to fetch out of office settings: \n"
-#| "%s"
 msgid "Failed to retrieve “Delegates” settings."
-msgstr ""
-"Nemožno prevziať nastavenia „mimo kancelárie“: \n"
-"%s"
+msgstr "Nepodarilo sa získať nastavenia delegátov."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:6
 msgid "Your Exchange account “{0}” has the status set as “Out of Office”."
-msgstr ""
+msgstr "Váš účet Exchange „{0}“ má nastavený stav „Mimo kancelárie“."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:7
 msgid "Failed to subscribe user folder."
-msgstr ""
+msgstr "Nepodarilo sa prihlásiť na odber priečinka používateľa."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:8
 msgid "Folder had been subscribed."
-msgstr ""
+msgstr "Odber priečinka je nastavený."
 
 #: ../src/EWS/evolution/module-ews-configuration.error.xml.h:9
 msgid "Folder of user “{0}” had been subscribed successfully."
-msgstr ""
+msgstr "Prihlásenie na odber priečinka používateľa „{0}“ bolo úspešné."
 
 #: ../src/EWS/registry/e-ews-backend.c:1044
 #: ../src/Microsoft365/registry/e-m365-backend.c:770
 #, c-format
 msgid "Could not determine a suitable folder class for a new folder named “%s”"
-msgstr ""
+msgstr "Nepodarilo sa určiť vhodnú triedu pre nový priečinok s názvom „%s“"
 
 #: ../src/EWS/registry/e-ews-backend.c:1132
 #, c-format
 msgid "Data source “%s” does not represent an Exchange Web Services folder"
-msgstr ""
+msgstr "Zdroj údajov „%s“ nepredstavuje priečinok Exchange Web Services"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2196
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:400
-#, fuzzy
-#| msgid "Folder does not exist"
 msgid "Folder ID is not set"
-msgstr "Priečinok neexistuje"
+msgstr "Identifikátor priečinka nie je nastavený"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2497
 msgid "Cannot save contact list into a Microsoft 365 address book"
-msgstr ""
+msgstr "Do adresára kontaktov služby Microsoft 365 sa nedá uložiť zoznam kontaktov"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2509
 msgid "Cannot modify organizational contact"
-msgstr ""
+msgstr "Kontakt organizácie sa nedá upraviť"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2511
 msgid "Cannot modify user contact"
-msgstr ""
+msgstr "Kontakt používateľa sa nedá upraviť"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2513
 msgid "Cannot modify recent contact"
-msgstr ""
+msgstr "Nedávny kontakt sa nedá upraviť"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2624
 msgid "Cannot remove organizational contact"
-msgstr ""
+msgstr "Kontakt organizácie sa nedá odstrániť"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2626
 msgid "Cannot remove user contact"
-msgstr ""
+msgstr "Kontakt používateľa sa nedá odstrániť"
 
 #: ../src/Microsoft365/addressbook/e-book-backend-m365.c:2628
 msgid "Cannot remove recent contact"
-msgstr ""
+msgstr "Nedávny kontakt sa nedá odstrániť"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:936
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1035
 msgid "Cannot store detached instances, because not supported in Microsoft 365"
 msgstr ""
+"Microsoft 365 nepodporuje ukladanie samostatne upravených výskytov "
+"opakovanej udalosti"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1194
 msgid "Can store only simple events into Microsoft 365 calendar"
-msgstr ""
+msgstr "Do kalendára služby Microsoft 365 sa dajú uložiť iba jednoduché udalosti"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1207
 msgid "Can store only simple tasks into Microsoft 365 task folder"
-msgstr ""
+msgstr "Do priečinka úloh služby Microsoft 365 sa dajú uložiť iba jednoduché úlohy"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1258
 #: ../src/Microsoft365/calendar/e-cal-backend-m365.c:1725
 msgid ""
 "Cannot create meetings organized by other users in a Microsoft 365 calendar."
 msgstr ""
+"V kalendári služby Microsoft 365 sa nedajú vytvárať stretnutia, ktoré "
+"organizujú iní používatelia."
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1779
 msgid "Microsoft 365 calendar cannot store more than one recurrence"
 msgstr ""
+"Do kalendára služby Microsoft 365 sa nedá uložiť viac ako jedno pravidlo "
+"opakovania"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1787
 msgid ""
 "Microsoft 365 calendar cannot store component with RDATE or EXRULE properties"
 msgstr ""
+"Do kalendára služby Microsoft 365 sa nedá uložiť položka s vlastnosťami "
+"RDATE alebo EXRULE"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:1927
 #, c-format
 msgid "Unknown recurrence frequency (%d)"
-msgstr ""
+msgstr "Neznáma frekvencia opakovania (%d)"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2081
 msgid "Microsoft 365 calendar cannot store more than one event reminder"
 msgstr ""
+"V kalendári služby Microsoft 365 sa dá pre každú udalosť uložiť iba jedno"
+" pripomenutie"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2114
 msgid "Microsoft 365 event can have only a reminder before event start"
-msgstr ""
+msgstr "V službe Microsoft 365 možno udalosť pripomenúť iba pred jej začiatkom"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2127
 msgid "Microsoft 365 task can have only a reminder with absolute time"
 msgstr ""
+"Pre úlohu v službe Microsoft 365 možno nastaviť pripomenutie iba na "
+"konkrétny dátum a čas"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2484
 #, c-format
 msgid "Microsoft 365 task cannot have attachments."
-msgstr ""
+msgstr "Úloha v službe Microsoft 365 nemôže mať prílohy."
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2587
 #, c-format
 msgid "Cannot store attachment with URI “%s”"
-msgstr ""
+msgstr "Príloha s adresou URI „%s“ sa nedá uložiť"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2589
 msgid "Failed to read attachment URI"
-msgstr ""
+msgstr "Nepodarilo sa prečítať adresu URI prílohy"
 
 #: ../src/Microsoft365/calendar/e-cal-backend-m365-utils.c:2603
 msgid "Failed to get inline attachment data"
-msgstr ""
+msgstr "Nepodarilo sa získať údaje vloženej prílohy"
 
 #: ../src/Microsoft365/camel/camel-m365-folder.c:264
 #: ../src/Microsoft365/camel/camel-m365-folder.c:386
@@ -1785,16 +1811,16 @@ msgstr ""
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1537
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1619
 msgid "Invalid folder state (missing parent store)"
-msgstr ""
+msgstr "Neplatný stav priečinka (chýba nadradené úložisko)"
 
 #: ../src/Microsoft365/camel/camel-m365-folder.c:555
 msgid "Follow-up"
-msgstr ""
+msgstr "Vybaviť"
 
 #: ../src/Microsoft365/camel/camel-m365-folder.c:1916
 #, c-format
 msgid "Folder “%s” doesn't correspond to any known folder"
-msgstr ""
+msgstr "Priečinok „%s“ nezodpovedá žiadnemu známemu priečinku"
 
 #: ../src/Microsoft365/camel/camel-m365-provider.c:51
 msgid "Microsoft 365"
@@ -1802,7 +1828,7 @@ msgstr "Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-provider.c:52
 msgid "For accessing Microsoft 365 server"
-msgstr ""
+msgstr "Na prístup k serveru Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:147
 #: ../src/Microsoft365/camel/camel-m365-transport.c:249
@@ -1811,50 +1837,48 @@ msgstr "Server Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:149
 msgid "Mail receive via Microsoft 365"
-msgstr ""
+msgstr "Príjem pošty cez Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:204
 #: ../src/Microsoft365/common/e-m365-connection.c:1505
 #, c-format
 msgid "Malformed URI: “%s”"
-msgstr ""
+msgstr "Nesprávny formát adresy URI „%s“"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:611
 msgid "Look up Microsoft 365 categories"
-msgstr ""
+msgstr "Vyhľadať kategórie v službe Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:620
 #: ../src/Microsoft365/camel/camel-m365-transport.c:175
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Failed to create connection"
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa vytvoriť pripojenie"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:785
-#, fuzzy, c-format
-#| msgid "Folder %s does not exist"
+#, c-format
 msgid "Parent folder “%s” does not exist"
-msgstr "Priečinok %s neexistuje"
+msgstr "Nadradený priečinok „%s“ neexistuje"
 
 #: ../src/Microsoft365/camel/camel-m365-store.c:1028
 #: ../src/Microsoft365/camel/camel-m365-store.c:1066
-#, fuzzy, c-format
-#| msgid "Folder %s does not exist"
+#, c-format
 msgid "Folder “%s” does not exist"
-msgstr "Priečinok %s neexistuje"
+msgstr "Priečinok „%s“ neexistuje"
 
 #: ../src/Microsoft365/camel/camel-m365-transport.c:251
 msgid "Mail delivery via Microsoft 365"
-msgstr ""
+msgstr "Doručovanie pošty cez Microsoft 365"
 
 #: ../src/Microsoft365/camel/camel-m365-transport.c:288
 msgid "Microsoft 365 server cannot send message with multiple From addresses"
 msgstr ""
+"Server Microsoft 365 nedokáže odoslať správu s viacerými adresami "
+"odosielateľa"
 
 #: ../src/Microsoft365/camel/camel-m365-transport.c:315
 #: ../src/Microsoft365/camel/camel-m365-utils.c:1011
 msgid "Failed to re-encode parts to base64: "
-msgstr ""
+msgstr "Nepodarilo sa znova zakódovať časti do formátu Base64: "
 
 #: ../src/Microsoft365/common/camel-sasl-xoauth2-microsoft365.c:13
 msgid "OAuth2 (Microsoft 365)"
@@ -1865,6 +1889,8 @@ msgid ""
 "This option will use an OAuth 2.0 access token to connect to the Microsoft "
 "365 server"
 msgstr ""
+"Pri pripojení k serveru Microsoft 365 sa použije prístupový token OAuth "
+"2.0"
 
 #. Translators: This is a user-visible string, display name of an OAuth2 service.
 #: ../src/Microsoft365/common/e-oauth2-service-microsoft365.c:167
@@ -1876,269 +1902,231 @@ msgstr "Microsoft365"
 #, c-format
 msgid "Server returned URL with unexpected host '%s', expected '%s'"
 msgstr ""
+"Server vrátil adresu URL s neočakávaným hostiteľom „%s“. Očakával sa "
+"hostiteľ „%s“."
 
 #: ../src/Microsoft365/common/e-m365-connection.c:1144
 #, c-format
 msgid "Microsoft 365 server is busy, waiting to retry (%d:%02d minute)"
 msgid_plural "Microsoft 365 server is busy, waiting to retry (%d:%02d minutes)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d:%02d min."
+msgstr[1] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d:%02d min."
+msgstr[2] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d:%02d min."
 
 #: ../src/Microsoft365/common/e-m365-connection.c:1150
 #, c-format
 msgid "Microsoft 365 server is busy, waiting to retry (%d second)"
 msgid_plural "Microsoft 365 server is busy, waiting to retry (%d seconds)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d sekúnd."
+msgstr[1] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d sekundu."
+msgstr[2] "Server Microsoft 365 je zaneprázdnený. Ďalší pokus o %d sekundy."
 
 #: ../src/Microsoft365/common/e-m365-connection.c:1275
 #: ../src/Microsoft365/common/e-m365-connection.c:1302
 msgid "Invalid data"
-msgstr ""
+msgstr "Neplatné údaje"
 
 #: ../src/Microsoft365/common/e-m365-connection.c:1300
-#, fuzzy
-#| msgid "Operation Cancelled"
 msgid "Operation was cancelled"
-msgstr "Operácia prerušená"
+msgstr "Operácia bola zrušená"
 
 #: ../src/Microsoft365/common/e-m365-connection.c:2006
 msgid "Failed to parse own Json data"
-msgstr ""
+msgstr "Nepodarilo sa spracovať vlastné údaje vo formáte JSON"
 
 #. Translators: the '%s' is replaced with the date/time, which the instance was looked up for
 #: ../src/Microsoft365/common/e-m365-connection.c:5558
 #, c-format
 msgid "Cannot find instance at '%s'"
-msgstr ""
+msgstr "Nenašiel sa výskyt v čase „%s“"
 
 #: ../src/Microsoft365/evolution/e-book-config-m365.c:64
 msgid "Maximum contacts to download"
-msgstr ""
+msgstr "Najvyšší počet kontaktov na stiahnutie"
 
 #: ../src/Microsoft365/evolution/e-m365-config-ui-extension.c:189
-#, fuzzy
-#| msgid "Microsoft 365 server"
 msgid "Edit Microsoft 365 calendar permissions"
-msgstr "Server Microsoft 365"
+msgstr "Upraviť oprávnenia kalendára služby Microsoft 365"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:251
 msgid "Not shared"
-msgstr ""
+msgstr "Nezdieľa sa"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:252
 msgid "Can view when I’m busy"
-msgstr ""
+msgstr "Vidí, kedy mám obsadené"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:253
 msgid "Can view titles and locations"
-msgstr ""
+msgstr "Vidí názvy a miesta"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:254
 msgid "Can view all details"
-msgstr ""
+msgstr "Vidí všetky podrobnosti"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:255
 msgid "Can edit"
-msgstr ""
+msgstr "Môže upravovať"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:256
 msgid "Delegate without private events"
-msgstr ""
+msgstr "Delegát bez prístupu k súkromným udalostiam"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:257
 msgid "Delegate with private events"
-msgstr ""
+msgstr "Delegát s prístupom k súkromným udalostiam"
 
 #. Translators: It's for custom permission setting, like some not known what it is precisely
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:259
-#, fuzzy
-#| msgctxt "PermissionsLevel"
-#| msgid "Custom"
 msgid "Custom"
 msgstr "Vlastné"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:283
-#, fuzzy
-#| msgid "Unknown error"
 msgid "Unknown permission"
-msgstr "Neznáma chyba"
+msgstr "Neznáme oprávnenie"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:353
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:418
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:655
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:755
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Cannot create connection object."
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nedá sa vytvoriť objekt pripojenia."
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:382
-#, fuzzy
-#| msgid "Writing folder permissions, please wait…"
 msgid "Updating permission, please wait…"
-msgstr "Zapisujú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Aktualizuje sa oprávnenie. Počkajte, prosím…"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:383
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Failed to update permission: "
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa aktualizovať oprávnenie: "
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:474
-#, fuzzy
-#| msgid "Reading folder permissions, please wait…"
 msgid "Removing permission, please wait…"
-msgstr "Čítajú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Odstraňuje sa oprávnenie. Počkajte, prosím…"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:475
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Failed to remove permission: "
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa odstrániť oprávnenie: "
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:575
-#, fuzzy
-#| msgid "Message to be sent within the organization"
 msgid "People in the Organization"
-msgstr "Správa na poslanie v rámci organizácie"
+msgstr "Ľudia v organizácii"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:609
-#, fuzzy
-#| msgid "Permissions"
 msgid "Remove permission"
-msgstr "Oprávnenia"
+msgstr "Odstrániť oprávnenie"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:668
-#, fuzzy
-#| msgid "No items found"
 msgid "No valid email address found."
-msgstr "Nenájdené žiadne položky"
+msgstr "Nenašla sa žiadna platná e-mailová adresa."
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:724
-#, fuzzy
-#| msgid "Reading folder permissions, please wait…"
 msgid "Saving new permission, please wait…"
-msgstr "Čítajú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Ukladá sa nové oprávnenie. Počkajte, prosím…"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:725
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Failed to save permission: "
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa uložiť oprávnenie: "
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:890
-#, fuzzy
-#| msgid "Permissions…"
 msgid "Edit calendar permissions…"
-msgstr "Oprávnenia…"
+msgstr "Upraviť oprávnenia kalendára…"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:893
 msgid "Cl_ose"
-msgstr ""
+msgstr "Za_vrieť"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:942
 msgid "_Cancel"
-msgstr ""
+msgstr "_Zrušiť"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:982
-#, fuzzy
-#| msgid "Calendar"
 msgid "Calendar:"
-msgstr "Kalendár"
+msgstr "Kalendár:"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1016
 msgid ""
 "Choose sharing permissions for this calendar. You can add people from within "
 "the organization or outside of it. It can be changed any time."
 msgstr ""
+"Vyberte oprávnenia na zdieľanie tohto kalendára. Môžete pridať ľudí z "
+"organizácie aj mimo nej. Oprávnenia môžete kedykoľvek zmeniť."
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1055
 msgid "_Share"
-msgstr ""
+msgstr "_Zdieľať"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1091
-#, fuzzy
-#| msgid "Message to be sent outside the organization"
 msgid "Inside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "V organizácii"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1116
-#, fuzzy
-#| msgid "Message to be sent outside the organization"
 msgid "Outside the organization"
-msgstr "Správa na poslanie mimo organizácie"
+msgstr "Mimo organizácie"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1145
-#, fuzzy
-#| msgid "Reading folder permissions, please wait…"
 msgid "Reading calendar permissions, please wait…"
-msgstr "Čítajú sa oprávnenia priečinka. Prosím, čakajte…"
+msgstr "Načítavajú sa oprávnenia kalendára. Počkajte, prosím…"
 
 #: ../src/Microsoft365/evolution/e-m365-edit-calendar-permissions.c:1146
-#, fuzzy
-#| msgid "Unable to create cache file"
 msgid "Failed to read permissions: "
-msgstr "Napodarilo sa vytvoriť súbor vyrovnávacie pamäte"
+msgstr "Nepodarilo sa načítať oprávnenia: "
 
 #: ../src/Microsoft365/evolution/e-m365-ooo-notificator.c:128
 #, c-format
 msgid "Your Microsoft 365 account “%s” has the status set as “Out of Office”."
-msgstr ""
+msgstr "Váš účet Microsoft 365 „%s“ má nastavený stav „Mimo kancelárie“."
 
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:209
 msgid "_Override Microsoft 365 OAuth2 settings"
-msgstr ""
+msgstr "_Prepísať nastavenia OAuth2 pre Microsoft 365"
 
 #. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in a Microsoft 365 world. Same for 'common', it's a default URL path.
 #. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:273
 msgid "Default tenant is “common“"
-msgstr ""
+msgstr "Predvolený nájomník je „common“"
 
 #. Translators: 'Tenant' here means a term used by Microsoft to identify a company or organization in a Microsoft 365 world.
 #. You probably do not want to translate it. More for example here: https://powerbi.microsoft.com/en-us/blog/what-is-a-tenant/
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:276
 #, c-format
 msgid "Default tenant is “%s”"
-msgstr ""
+msgstr "Predvolený nájomník je „%s“"
 
 #: ../src/Microsoft365/evolution/e-mail-config-m365-backend.c:328
 msgid "_Redirect URI:"
-msgstr ""
+msgstr "Adresa URI p_resmerovania:"
 
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:401
 msgid ""
 "The Out of Office settings can be only seen here, use the web interface to "
 "change them."
 msgstr ""
+"Nastavenia funkcie „Mimo kancelárie“ si tu môžete iba pozrieť. Ak ich "
+"chcete zmeniť, použite webové rozhranie."
 
 #: ../src/Microsoft365/evolution/e-mail-config-m365-ooo-page.c:761
-#, fuzzy, c-format
-#| msgid "The reported error was “{0}”."
+#, c-format
 msgid "The reported error was “%s”."
-msgstr "Ohlásená chyba bola „{0}."
+msgstr "Nahlásená chyba: „%s“."
 
 #: ../src/Microsoft365/registry/e-m365-backend.c:453
 msgid "Organizational Contacts"
-msgstr ""
+msgstr "Kontakty organizácie"
 
 #: ../src/Microsoft365/registry/e-m365-backend.c:460
 msgid "Organizational Users"
-msgstr ""
+msgstr "Používatelia organizácie"
 
 #: ../src/Microsoft365/registry/e-m365-backend.c:467
-#, fuzzy
-#| msgid "Contacts"
 msgid "Recent Contacts"
-msgstr "Kontakty"
+msgstr "Nedávne kontakty"
 
 #: ../src/Microsoft365/registry/e-m365-backend.c:861
 #, c-format
 msgid "Data source “%s” does not represent a Microsoft 365 folder"
-msgstr ""
+msgstr "Zdroj údajov „%s“ nepredstavuje priečinok služby Microsoft 365"
 
 #, c-format
 #~ msgid "Could not load summary for %s"
